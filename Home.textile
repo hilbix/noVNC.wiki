@@ -1,1 +1,1 @@
-Welcome to the noVNC wiki!
+Welcome to the vnc-html5 wiki!
