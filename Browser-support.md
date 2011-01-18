@@ -1,4 +1,4 @@
-## noVNC: Browser Support
+This list show results of testing noVNC on various browser and OS combinations.
 
 ### Ubuntu Karmic (9.10)
 
