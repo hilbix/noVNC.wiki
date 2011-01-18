@@ -1,4 +1,5 @@
-## Here are some thoughts related to noVNC performance.
+Here are some thoughts related to noVNC performance including areas
+that have the most potential for improvement.
 
 ### Session recording and playback
 
