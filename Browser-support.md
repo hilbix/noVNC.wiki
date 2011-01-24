@@ -13,7 +13,7 @@ This list show results of testing noVNC on various browser and OS combinations.
         <td>Very fast. Native WebSockets.</td>
     </tr> <tr>
         <td>Chrome 7.0.510.0</td>
-        <td>Very good.</td>
+        <td>Very good</td>
         <td>WebKit render bug workaround (see note 3)</td>
     </tr> <tr>
         <td>Chrome 5.0.375.29</td>
@@ -37,7 +37,7 @@ This list show results of testing noVNC on various browser and OS combinations.
         <td>Slow due to broken putImageData and web-socket-js.</td>
     </tr> <tr>
         <td>Opera 11.00 (native WebSockets)</td>
-        <td>Good.</td>
+        <td>Good</td>
         <td>Opera WebSockets must be turned on (see note 4)</td>
     </tr> <tr>
         <td>Opera 11.00 (web-socket-js)</td>
