@@ -8,13 +8,21 @@ This list show results of testing noVNC on various browser and OS combinations.
         <th>Status</th>
         <th>Performance/Notes</th>
     </tr> <tr>
+        <td>Chrome 8.0.552.215</td>
+        <td>Excellent</td>
+        <td>Very fast. Native WebSockets.</td>
+    </tr> <tr>
         <td>Chrome 7.0.510.0</td>
-        <td><strong>Broken</strong></td>
-        <td>WebKit render bug (see note 3)</td>
+        <td>Very good.</td>
+        <td>WebKit render bug workaround (see note 3)</td>
     </tr> <tr>
         <td>Chrome 5.0.375.29</td>
         <td>Excellent</td>
         <td>Very fast. Native WebSockets.</td>
+    </tr> <tr>
+        <td>Firefox 4.0 Beta 9</td>
+        <td>Good</td>
+        <td>Native WebSockets must be turned on (see note 4)</td>
     </tr> <tr>
         <td>Firefox 4.0 Beta 6</td>
         <td>Excellent</td>
@@ -27,6 +35,14 @@ This list show results of testing noVNC on various browser and OS combinations.
         <td>Arora 0.10.1</td>
         <td>Fair</td>
         <td>Slow due to broken putImageData and web-socket-js.</td>
+    </tr> <tr>
+        <td>Opera 11.00 (native WebSockets)</td>
+        <td>Good.</td>
+        <td>Opera WebSockets must be turned on (see note 4)</td>
+    </tr> <tr>
+        <td>Opera 11.00 (web-socket-js)</td>
+        <td>Poor</td>
+        <td>web-socket-js/Flash slows down dramatically over time</td>
     </tr> <tr>
         <td>Opera 10.60</td>
         <td>Poor</td>
@@ -122,3 +138,9 @@ This list show results of testing noVNC on various browser and OS combinations.
   href="https://bugs.webkit.org/show_bug.cgi?id=46319">#46319</a>.
   The noVNC bug is <a
   href="http://github.com/kanaka/novnc/issues/#issue/28">#28</a>.
+
+* Note 4: Firefox 4.0 native WebSockets support can be enabled by
+  navigating to URL `about:config` and enabling option
+  `network.websocket.override-security-block`. Opera 11 native
+  WebSockets support can be enabled by browsing to URL
+  `opera:config#UserPrefs|EnableWebSockets` and enabling the option.
