@@ -137,7 +137,9 @@ This list show results of testing noVNC on various browser and OS combinations.
   bug. The WebKit bug is <a
   href="https://bugs.webkit.org/show_bug.cgi?id=46319">#46319</a>.
   The noVNC bug is <a
-  href="http://github.com/kanaka/novnc/issues/#issue/28">#28</a>.
+  href="http://github.com/kanaka/novnc/issues/#issue/28">#28</a>. The
+  workaround causes a very slight rendering slowdown in buggy versions
+  of WebKit/Chrome.
 
 * Note 4: Firefox 4.0 native WebSockets support can be enabled by
   navigating to URL `about:config` and enabling option
