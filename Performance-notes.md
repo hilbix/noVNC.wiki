@@ -76,10 +76,14 @@ direction to go in this area.
 
 ### tight encoding
 
+Of the normal RFB encodings noVNC supports "raw", "copyrect", "RRE"
+and "hextile". The "hextile" encoding is much more bandwidth efficient
+than "raw" or "RRE" but it is still not nearly as efficient as some of
+the other zlib based encodings: "zlib", "ZRLE", and "tight".
+
 I briefly explored implementing the "tight" encoding in noVNC but
-quickly discovered that tight uses zlib to compress the lossless pixel
-data in the stream. Decompressing zlib in Javascript is relatively
-slow so I gave up on that route.
+tight uses zlib compression and decompressing zlib directly in
+Javascript is relatively slow so I gave up on that route.
 
 However, there might be a way to trick the browser into doing zlib
 decompression in native code instead of Javascript. Tobias Schneider

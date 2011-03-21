@@ -20,9 +20,9 @@ This list show results of testing noVNC on various browser and OS combinations.
         <td>Excellent</td>
         <td>Very fast. Native WebSockets.</td>
     </tr> <tr>
-        <td>Firefox 4.0 Beta 9</td>
+        <td>Firefox 4.0</td>
         <td>Good</td>
-        <td>Native WebSockets must be turned on (see note 4)</td>
+        <td>Very good with native WebSockets enabled (see note 4)</td>
     </tr> <tr>
         <td>Firefox 4.0 Beta 6</td>
         <td>Excellent</td>
