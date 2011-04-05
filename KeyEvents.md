@@ -8,17 +8,6 @@ input/actions. This assumes that in keyDown, special keys have their
 default action stopped and are prevented from bubbling (this stops the
 keyPress event in Webkit and IE9).
 
-Similar information in more detail can be found at the [W3](http://dev.w3.org/2006/webapi/DOM-Level-3-Events/html/Note-KeyProps.html).
-
-Legend:
-
-    D:    = keyDown event
-    P:    = keyPress event
-    U:    = keyUp event
-    k/c/w = keyCode / charCode / which
-    u     = undefined value
-
-
 <table>
     <tr>
         <td>
@@ -121,6 +110,20 @@ Legend:
         </td>
     </tr>
 </table>
+
+Legend:
+
+    D:    = keyDown event
+    P:    = keyPress event
+    U:    = keyUp event
+    k/c/w = keyCode / charCode / which
+    u     = undefined value
+
+
+### Useful browser keyboard event links:
+
+* [W3 Legacy Keyboard Event Properties](http://dev.w3.org/2006/webapi/DOM-Level-3-Events/html/Note-KeyProps.html).
+* [Javascript Madness: Keyboard Events](http://unixpapa.com/js/key.html)
 
 
 ### Simple Keyboard Events Test
