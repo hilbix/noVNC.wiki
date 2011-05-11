@@ -21,8 +21,8 @@ layered on the HTML5 canvas element.
 * **Websock** (include/network.js): Websock client from websockify
 with transparent binary data support. Automatic fallback to the
 [web-socket-js](https://github.com/gimite/web-socket-js) Flash
-Websocket shim/polyfill. [API
-wiki page](https://github.com/kanaka/websockify/wiki/websock.js).
+Websocket shim/polyfill. [Websock
+API](https://github.com/kanaka/websockify/wiki/websock.js) wiki page.
 
 * **RFB** (include/rfb.js): Main class that implements the RFB
 protocol and stitches the other classes together.
