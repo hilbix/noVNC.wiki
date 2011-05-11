@@ -8,6 +8,9 @@ noVNC is a browser based VNC client implemented using HTML5 technologies (Web So
 - [Advanced Usage](wiki/Advanced-usage). Generating an SSL
   certificate, starting a VNC server, advanced websockify usage, etc.
 
+- [Modules/API](wiki/ModuleAPI). The library modules that make up
+  noVNC and their Javascript API.
+
 - [Integrating noVNC](wiki/Integration) into existing projects.
 
 - [Troubleshooting noVNC problems](wiki/Troubleshooting).
