@@ -371,7 +371,7 @@ a synchronous rendering library and has no callback events.
     </tr>
     <tr>
         <td>onUpdateState</td> <td colspan=3>(rfb, state, oldstate, statusMsg)</td>
-        <td>RFB state update/change</td>
+        <td>RFB state update/change (see details below)</td>
     </tr>
     <tr>
         <td>onPasswordRequired</td> <td colspan=3>(rfb)</td>
@@ -387,17 +387,17 @@ a synchronous rendering library and has no callback events.
     </tr>
     <tr>
         <td>onFBUReceive</td> <td colspan=3>(rfb, fbu)</td>
-        <td>RFB FBU received but not yet processed</td>
+        <td>RFB FBU received but not yet processed (see details below)</td>
     </tr>
     <tr>
         <td>onFBUComplete</td> <td colspan=3>(rfb, fbu)</td>
-        <td>RFB FBU received and processed</td>
+        <td>RFB FBU received and processed (see details below)</td>
     </tr>
 
 </table>
 
 
-**RFB.onUpdateState Details**
+**RFB onUpdateState callback details**
 
 The RFB module has an 'onUpdateState' callback that is invoked after
 the noVNC page and/or protocol state changes. Here is a list of the
@@ -460,3 +460,21 @@ states that are reported.
 </table>
 
 
+**RFB onFBUReceive and on FBUComplete callback details**
+
+The onFBUReceive callback is invoked when a frame buffer update
+message has been received from the server but before the RFB class has
+done any additional handling. The onFBUComplete callback is invoked
+with the same information but after the RFB class has handled the
+message.
+
+The 'fbu' parameter is an object with the following structure:
+
+    {
+        x:            FBU_x_position,
+        y:            FBU_y_position, 
+        width:        FBU_width,
+        height:       FBU_height,
+        encoding:     FBU_encoding_number,
+        encodingName: FBU_encoding_string
+    }
