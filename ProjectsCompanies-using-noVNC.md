@@ -15,10 +15,9 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [Archipel](http://archipelproject.org):
   Demo [video](http://antoinemercadal.fr/archipelblog/wp-content/themes/ArchipelWPTemplate/video_youtube.php?title=VNC%20Demonstration&id=te_bzW574Zo)
 
-* [openQRM](http://www.openqrm.com/): VNC plugin available
-  by request. Probably included in [version
-  4.8](http://www.openqrm.com/?q=node/15). Demo
-  [video](http://www.openqrm-enterprise.com/news/details/article/remote-vm-console-plugin-available.html).
+* [openQRM](http://www.openqrm.com/):
+  Included in [version 4.8](http://www.openqrm.com/?q=node/192).
+  Demo [video](http://www.openqrm-enterprise.com/news/details/article/remote-vm-console-plugin-available.html).
 
 * [OpenNode](http://www.opennodecloud.com/): uses noVNC in
   [OpenNode Management Console](http://opennode.activesys.org/about/software-included-in-opennode/).
