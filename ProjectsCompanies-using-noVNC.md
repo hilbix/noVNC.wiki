@@ -34,3 +34,6 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [OpenNebula](http://opennebula.org/):
   added as feature in [OpenNebula release 3.0](http://blog.opennebula.org/?p=1626). Add in [issue #564](http://dev.opennebula.org/issues/564)
 
+* [CloudSigma](http://www.cloudsigma.com/):
+  used for VNC console access in their IaaS product.
+
