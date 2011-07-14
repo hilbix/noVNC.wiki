@@ -6,7 +6,7 @@ projects/products that are in development that are not listed here
 yet. If you know of other projects or companies that are using noVNC,
 please [drop me a note](https://github.com/inbox/new/kanaka).
 
-* [Sentry Data Systems](http://www.sentryds.com): uses noVNC in the
+* [Sentry Data Systems](http://www.sentryds.com): used in the
   [Datanex Cloud Computing Platform](http://www.sentryds.com/products/datanex/).
 
 * [Ganeti Web Manager](http://code.osuosl.org/projects/ganeti-webmgr):
@@ -19,11 +19,11 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
   Included in [version 4.8](http://www.openqrm.com/?q=node/192).
   Demo [video](http://www.openqrm-enterprise.com/news/details/article/remote-vm-console-plugin-available.html).
 
-* [OpenNode](http://www.opennodecloud.com/): uses noVNC in
+* [OpenNode](http://www.opennodecloud.com/): used in
   [OpenNode Management Console](http://opennode.activesys.org/about/software-included-in-opennode/).
   OMC [Screencast](http://opennode.activesys.org/about/opennode-management-console-screencast/).
 
-* [OpenStack](http://www.openstack.org): uses noVNC in Cactus release
+* [OpenStack](http://www.openstack.org): used in Cactus release
   of [OpenStack Compute (Nova)](http://nova.openstack.org/runnova/vncconsole.html).
   OpenStack [Screencast](http://player.vimeo.com/video/20787736?autoplay=1) with noVNC shown at about 2:17.
 
@@ -34,7 +34,7 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
   used for VNC console access in their IaaS product.
 
 * [Zentyal (formerly eBox)](http://www.zentyal.org/):
-  part of Zentyal VM management in version 2.1. noVNC packages included in Zentyal [PPA](https://launchpad.net/~zentyal/+archive/2.1/+packages) (package repository). noVNC in Zentyal [source repository](http://trac.zentyal.org/browser/trunk/extra/novnc)
+  used for VM management in version 2.1. Zentyal [PPA](https://launchpad.net/~zentyal/+archive/2.1/+packages) (package repository). noVNC in [source repository](http://trac.zentyal.org/browser/trunk/extra/novnc)
 
 
 ## Projects/Companies using parts of noVNC
