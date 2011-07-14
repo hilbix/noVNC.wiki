@@ -27,13 +27,22 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
   of [OpenStack Compute (Nova)](http://nova.openstack.org/runnova/vncconsole.html).
   OpenStack [Screencast](http://player.vimeo.com/video/20787736?autoplay=1) with noVNC shown at about 2:17.
 
-* [Broadway (HTML5 GDK/GTK+ backend)](http://blogs.gnome.org/alexl/2011/03/15/gtk-html-backend-update/):
-  uses noVNC keyboard/input handling code.
-  [Commit email](http://mail.gnome.org/archives/commits-list/2011-April/msg06623.html). Source file: [broadway.js](http://git.gnome.org/browse/gtk+/tree/gdk/broadway/broadway.js).
-
 * [OpenNebula](http://opennebula.org/):
   added as feature in [OpenNebula release 3.0](http://blog.opennebula.org/?p=1626). Add in [issue #564](http://dev.opennebula.org/issues/564)
 
 * [CloudSigma](http://www.cloudsigma.com/):
   used for VNC console access in their IaaS product.
+
+* [Zentyal (formerly eBox)](http://www.zentyal.org/):
+  part of Zentyal VM management in version 2.1. noVNC packages included in Zentyal [PPA](https://launchpad.net/~zentyal/+archive/2.1/+packages) (package repository). noVNC in Zentyal [source repository](http://trac.zentyal.org/browser/trunk/extra/novnc)
+
+
+## Projects/Companies using parts of noVNC
+
+Here is a list or projects/companies that I know of that are using
+code from noVNC.
+
+* [Broadway (HTML5 GDK/GTK+ backend)](http://blogs.gnome.org/alexl/2011/03/15/gtk-html-backend-update/):
+  uses noVNC keyboard/input handling code.
+  [Commit email](http://mail.gnome.org/archives/commits-list/2011-April/msg06623.html). Source file: [broadway.js](http://git.gnome.org/browse/gtk+/tree/gdk/broadway/broadway.js).
 
