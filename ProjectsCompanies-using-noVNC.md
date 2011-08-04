@@ -28,13 +28,16 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
   OpenStack [Screencast](http://player.vimeo.com/video/20787736?autoplay=1) with noVNC shown at about 2:17.
 
 * [OpenNebula](http://opennebula.org/):
-  added as feature in [OpenNebula release 3.0](http://blog.opennebula.org/?p=1626). Add in [issue #564](http://dev.opennebula.org/issues/564). Setup [instructions](http://opennebula.org/documentation:rel3.0:sunstone#vnc_requirements).
+  Added as feature in [OpenNebula release 3.0](http://blog.opennebula.org/?p=1626). Add in [issue #564](http://dev.opennebula.org/issues/564). Setup [instructions](http://opennebula.org/documentation:rel3.0:sunstone#vnc_requirements).
 
 * [CloudSigma](http://www.cloudsigma.com/):
-  used for VNC console access in their IaaS product.
+  Used for VNC console access in their IaaS product.
 
 * [Zentyal (formerly eBox)](http://www.zentyal.org/):
-  used for VM management in version 2.1. Zentyal [PPA](https://launchpad.net/~zentyal/+archive/2.1/+packages) (package repository). noVNC in [source repository](http://trac.zentyal.org/browser/trunk/extra/novnc)
+  Used for VM management in version 2.1. Zentyal [PPA](https://launchpad.net/~zentyal/+archive/2.1/+packages) (package repository). noVNC in [source repository](http://trac.zentyal.org/browser/trunk/extra/novnc)
+
+* [SlapOS](http://www.slapos.org): 
+  Used for VNC access to IaaS system platform [ViFiB](http://www.vifib.ne) (pre-release). Github [project repository](http://github.com/SlapOS/slapos). 
 
 
 ## Projects/Companies using parts of noVNC
