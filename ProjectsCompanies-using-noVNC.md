@@ -15,11 +15,11 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [Archipel](http://archipelproject.org):
   Demo [video](http://antoinemercadal.fr/archipelblog/wp-content/themes/ArchipelWPTemplate/video_youtube.php?title=VNC%20Demonstration&id=te_bzW574Zo)
 
-* [openQRM](http://www.openqrm.com/):
+* [openQRM](http://www.openqrm.com):
   Included in [version 4.8](http://www.openqrm.com/?q=node/192).
   Demo [video](http://www.openqrm-enterprise.com/news/details/article/remote-vm-console-plugin-available.html).
 
-* [OpenNode](http://www.opennodecloud.com/): used in
+* [OpenNode](http://www.opennodecloud.com): used in
   [OpenNode Management Console](http://opennode.activesys.org/about/software-included-in-opennode/).
   OMC [Screencast](http://opennode.activesys.org/about/opennode-management-console-screencast/).
 
@@ -27,17 +27,17 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
   of [OpenStack Compute (Nova)](http://nova.openstack.org/runnova/vncconsole.html).
   OpenStack [Screencast](http://player.vimeo.com/video/20787736?autoplay=1) with noVNC shown at about 2:17.
 
-* [OpenNebula](http://opennebula.org/):
+* [OpenNebula](http://opennebula.org):
   Added as feature in [OpenNebula release 3.0](http://blog.opennebula.org/?p=1626). Add in [issue #564](http://dev.opennebula.org/issues/564). Setup [instructions](http://opennebula.org/documentation:rel3.0:sunstone#vnc_requirements).
 
-* [CloudSigma](http://www.cloudsigma.com/):
+* [CloudSigma](http://www.cloudsigma.com):
   Used for VNC console access in their IaaS product.
 
-* [Zentyal (formerly eBox)](http://www.zentyal.org/):
+* [Zentyal (formerly eBox)](http://www.zentyal.org):
   Used for VM management in version 2.1. Zentyal [PPA](https://launchpad.net/~zentyal/+archive/2.1/+packages) (package repository). noVNC in [source repository](http://trac.zentyal.org/browser/trunk/extra/novnc)
 
 * [SlapOS](http://www.slapos.org): 
-  Used for VNC access to IaaS system platform [ViFiB](http://www.vifib.ne) (pre-release). Github [project repository](http://github.com/SlapOS/slapos). 
+  Used for VNC access to IaaS system platform [ViFiB](http://www.vifib.net) (pre-release). Github [project repository](http://github.com/SlapOS/slapos). 
 
 
 ## Projects/Companies using parts of noVNC
