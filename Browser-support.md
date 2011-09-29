@@ -11,7 +11,7 @@ In general this means:
 
 The older v0.1 release of noVNC has some support for older browsers
 (e.g. Firefox 3.0, Chrome 4-7, Opera 10). Testing results for v0.1
-can be found at [Browser Support v0.1](wiki/Browser-support-0.1).
+can be found at [Browser Support v0.1](Browser-support-0.1).
 
 The following tables show results of testing the current version of
 noVNC on various browser and OS combinations.
