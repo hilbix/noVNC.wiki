@@ -24,4 +24,4 @@ C:\Python27\python.exe setup.py py2exe --includes numpy
 
 8. In the utils folder you will now have a new folder 'dist' which contains the compiled exe which you can run exactly as you would run the websockify eg.:
 
-websockify.exe 172.16.0.1:5901 172.16.0.5900
+> websockify.exe 172.16.0.1:5901 172.16.0.5900
