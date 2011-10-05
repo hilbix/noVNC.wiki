@@ -1,6 +1,7 @@
 This quick guide provides instructions on how to compile websockify as a Windows application which does not require Python and associated modules to be installed to run. I found this is quite useful as we wished to deploy noVNC to a large number of PC's. To spread the load of running websocket servers we identified running the websocket server on the same PC as the VNC would provide better performance.  
 
 On the PC you are using to compile websockify.
+
 1. Download and install Python 2.7 ([python.org](python.org)).
 
 2. Download and install Numpy module for Python 2.7 ([http://numpy.scipy.org/](http://numpy.scipy.org/)).
