@@ -20,7 +20,7 @@ On the PC you are using to compile websockify.
 >setup(console=['websockify'])
 
 7. Compile websockify including numpy using following command in command prompt (navigate to noVNC utils folder first).
-C:\Python27\python.exe setup.py py2exe --includes numpy
+> C:\Python27\python.exe setup.py py2exe --includes numpy
 
 8. In the utils folder you will now have a new folder 'dist' which contains the compiled exe which you can run exactly as you would run the websockify eg.:
 
