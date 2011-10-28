@@ -39,6 +39,8 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [SlapOS](http://www.slapos.org): 
   Used for VNC access to IaaS system platform [ViFiB](http://www.vifib.net) (pre-release). Github [project repository](http://github.com/SlapOS/slapos). 
 
+* [Intel MeshCentral](https://meshcentral.com): Remote monitoring and management web site. [Blog post](http://software.intel.com/en-us/blogs/2011/10/13/meshcentralcom-all-javascript-vnc-support/) about integration of noVNC.
+
 * [Amahi](http://www.amahi.org): 
   Available as an application for Amahi Home Server.
 
