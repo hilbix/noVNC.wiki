@@ -22,6 +22,9 @@ noVNC is a browser based VNC client implemented using HTML5 technologies (Web So
 - [Keyboard Events](wiki/KeyEvents)
 
 - [Compiling Windows Executable](wiki/Compiling-Websockify-to-Windows-Executable)
+
+- [Windows Websockify Service Readme](wiki/Windows-Websockify-Service-Readme)
+
 ### Other noVNC pages:
 
 - [README](https://github.com/kanaka/noVNC/blob/master/README.md)
