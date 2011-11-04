@@ -27,4 +27,4 @@ On the PC you are using to compile websockify.
 > websockify.exe 172.16.0.1:5901 172.16.0.5900
 
 Optionally you might also wan't to run compiled websockify executable as Windows service. If so see this guide:
-[Windows Websockify Service Readme](wiki/Windows-Websockify-Service-Readme)
+[Windows Websockify Service Readme](Windows-Websockify-Service-Readme)
