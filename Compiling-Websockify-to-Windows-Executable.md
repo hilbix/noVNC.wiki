@@ -25,3 +25,6 @@ On the PC you are using to compile websockify.
 8. In the utils folder you will now have a new folder 'dist' which contains the compiled exe which you can run exactly as you would run the websockify eg.:
 
 > websockify.exe 172.16.0.1:5901 172.16.0.5900
+
+Optionally you might also wan't to run compiled websockify executable as Windows service. If so see this guide:
+[Windows Websockify Service Readme](wiki)Windows-Websockify-Service-Readme
