@@ -44,6 +44,8 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [Amahi](http://www.amahi.org): 
   Available as an [application](http://www.amahi.org/apps/novnc) for Amahi Home Server. [Wiki page](https://wiki.amahi.org/index.php/NoVNC).
 
+* [Brightbox](http://brightbox.com): 
+  Used for the Brightbox Cloud Server [Graphical Console](http://docs.brightbox.com/guides/cli/graphical-console/)
 
 ## Projects/Companies using parts of noVNC
 
