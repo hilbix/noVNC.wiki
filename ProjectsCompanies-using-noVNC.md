@@ -6,9 +6,6 @@ projects/products that are in development that are not listed here
 yet. If you know of other projects or companies that are using noVNC,
 please [drop me a note](https://github.com/inbox/new/kanaka).
 
-* [Sentry Data Systems](http://www.sentryds.com): used in the
-  [Datanex Cloud Computing Platform](http://www.sentryds.com/products/datanex/).
-
 * [Ganeti Web Manager](http://code.osuosl.org/projects/ganeti-webmgr):
   Feature [#1935](http://code.osuosl.org/issues/1935).
 
@@ -46,6 +43,9 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 
 * [Brightbox](http://brightbox.com): 
   Used for the Brightbox Cloud Server [Graphical Console](http://docs.brightbox.com/guides/cli/graphical-console/)
+
+* [libvncserver](http://libvncserver.sourceforge.net): 
+  Included as alternative to Java client.
 
 ## Projects/Companies using parts of noVNC
 
