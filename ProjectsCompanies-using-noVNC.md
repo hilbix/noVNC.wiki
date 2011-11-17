@@ -44,7 +44,7 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [Brightbox](http://brightbox.com): 
   Used for the Brightbox Cloud Server [Graphical Console](http://docs.brightbox.com/guides/cli/graphical-console/)
 
-* [libvncserver](http://libvncserver.sourceforge.net): 
+* [LibVNCServer](http://libvncserver.sourceforge.net): 
   Included as alternative to Java client.
 
 ## Projects/Companies using parts of noVNC
