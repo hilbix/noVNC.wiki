@@ -20,5 +20,5 @@ noVNC git version, and VNC server name/version.
 
 If you suspect a problem with the web-socket-js flash emulator you can
 turn on debugging by setting `window.WEB_SOCKET_DEBUG=1;` in
-include/vnc.js. This will enable Flash debug output to the web debug
+include/websock.js. This will enable Flash debug output to the web debug
 console.
