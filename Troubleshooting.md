@@ -22,9 +22,11 @@ called "firebug" that gives console logging support.
 First, load the noVNC page with `logging=debug` added to the query string.
 For example `vnc.html?logging=debug`.
 
-Then, activate the console logger in your browser.  With Chrome it can
+Then, activate the Javascript console in your browser.  With Chrome it can
 be activate using Ctrl+Shift+J and then switching to the "Console"
-tab. With firefox+firebug, it can be activated using Ctrl+F12.
+tab. With firefox+firebug, it can be activated using Ctrl+F12. In iOS (iPhone 
+and iPad) you can activate the Debug Console via the main Settings app under 
+Safari->Developer->Debug Console.
 
 Now reproduce the problem. The console log output will give more
 information about what is going wrong and where in the code the
