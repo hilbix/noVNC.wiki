@@ -47,6 +47,9 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [LibVNCServer](http://libvncserver.sourceforge.net): 
   Included as alternative to Java client.
 
+* [Foreman](http://theforeman.org):
+  Provide console/vnc access to libvirt/oVirt and VMWare ESX/VCenter
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
