@@ -44,11 +44,11 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [Brightbox](http://brightbox.com): 
   Used for the Brightbox Cloud Server [Graphical Console](http://docs.brightbox.com/guides/cli/graphical-console/)
 
+* [Foreman](http://theforeman.org): 
+  Console/VNC access to libvirt/oVirt and VMWare ESX/VCenter in Foreman (Complete Machine Life Cycle Management). [Blog post](http://cloudprovisioning.wordpress.com/2012/04/04/what-is-in-the-pipe/).
+
 * [LibVNCServer](http://libvncserver.sourceforge.net): 
   Included as alternative to Java client.
-
-* [Foreman](http://theforeman.org):
-  Provide console/vnc access to libvirt/oVirt and VMWare ESX/VCenter
 
 ## Projects/Companies using parts of noVNC
 
