@@ -1,13 +1,4 @@
-* To encrypt the traffic using the WebSocket 'wss://' URI scheme you
-  need to generate a certificate for the proxy to load. By default the
-  proxy loads a certificate file name `self.pem` but the `--cert=CERT`
-  option can override the file name. You can generate a self-signed
-  certificate using openssl. When asked for the common name, use the
-  hostname of the server where the proxy will be running:
-
-```
-openssl req -new -x509 -days 365 -nodes -out self.pem -keyout self.pem
-```
+* See the [websockify encryption page](https://github.com/kanaka/websockify/wiki/Encrypted-Connections) for how to use or troubleshoot encrypted WebSocket connections.
 
 * `tightvnc` provide a nice startup script that can be used to run
   a separate X desktop that is served by VNC. To install and run the
@@ -59,4 +50,3 @@ x11vnc -forever -display :0
   support 'wss://' (TLS) then see the
   [websockify README](http://github.com/kanaka/websockify/blob/master/README.md)
   for instructions on building the ssl module.
-
