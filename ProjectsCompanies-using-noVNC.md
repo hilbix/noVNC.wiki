@@ -50,6 +50,9 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [LibVNCServer](http://libvncserver.sourceforge.net): 
   Included as alternative to Java client.
 
+* [PocketVNC](http://www.pocketvnc.com/blog/?page_id=7): 
+  PocketVNC includes noVNC and has direct WebSocket support in the server. [Blog post](http://www.pocketvnc.com/blog/?page_id=866) about the integration and architecture.
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
