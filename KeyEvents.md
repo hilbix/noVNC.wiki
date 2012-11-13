@@ -413,6 +413,15 @@ When you hit the ' **^** ' key twice, you can get a keyCode for ' **^** '. Chrom
       keypress keyCode=94  (^)   which=94  (^)   charCode=94  (^)  
       keyup    keyCode=192       which=192       charCode=0
 
+#### Opera 12.10 for linux
+When you hit the ' **^** ' key twice, you will get the following events. It is completely broken.
+
+      keyup    keyCode=192       which=192       charCode=0        
+
+      keydown  keyCode=231       which=231       charCode=0        
+      keypress keyCode=94  (^)   which=94  (^)   charCode=94  (^)  
+      keyup    keyCode=192       which=192       charCode=0
+
 
 ### IME　--- Input Method Editor
 It is popular to use an IME to input non-alphabetical characters. It intercepts all key events to leave the events broken. If the IME gets activated, you may get **229** as a keyCode on any key strokes and there will be no keypress events.
