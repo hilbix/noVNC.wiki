@@ -268,14 +268,13 @@ The ALRGR key generates broken events. When you hit the **ALTGR** and **q** keys
         keyup    keyCode=0         which=0         charCode=0
 
 #### Chrome 23.0 for Linux
-The ALRGR key works as a modifier but it won't generate its own keyCode. When you hit the **ALTGR** and **q** keys, the following events will be generated.
+The ALRGR key works as a modifier but it won't generate its own keyCode. When you hit the **ALTGR** and **q** keys, the following events will be generated. The keyCode of the **q** key is also twisted.
 
         keydown  keyCode=0         which=0         charCode=0        
         keydown  keyCode=50  (2)   which=50  (2)   charCode=0        
         keypress keyCode=64  (@)   which=64  (@)   charCode=64  (@)  
         keyup    keyCode=50  (2)   which=50  (2)   charCode=0        
         keyup    keyCode=0         which=0         charCode=0
-
 
 #### Chrome 22.0 for Windows
 This version works fine with the ALTGR key. When you hit the **ALTGR** and **q** keys, the following events will be generated.
@@ -287,6 +286,15 @@ This version works fine with the ALTGR key. When you hit the **ALTGR** and **q**
         keyup    keyCode=81  (Q)   which=81  (Q)   charCode=0        
         keyup    keyCode=18        which=18        charCode=0        
         keyup    keyCode=17        which=17        charCode=0
+
+#### Opera 12.10 for Linux
+The ALRGR key works as a modifier but it won't generate its own keyCode. When you hit the **ALTGR** and **q** keys, the following events will be generated. This behavior is similar to that of Chrome.
+
+        keydown  keyCode=0         which=0         charCode=0        
+        keydown  keyCode=81  (Q)   which=81  (Q)   charCode=0        
+        keypress keyCode=64  (@)   which=64  (@)   charCode=64  (@)  
+        keyup    keyCode=81  (Q)   which=81  (Q)   charCode=0    
+        keyup    keyCode=0         which=0         charCode=0
 
 
 ### Auto Repeated Key events
