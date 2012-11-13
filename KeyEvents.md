@@ -391,6 +391,13 @@ When you hit the ' **^** ' key twice, the following events will be generated. Th
       keydown  keyCode=0         which=0         charCode=0        
       keyup    keyCode=0         which=0         charCode=0
 
+Hitting the ' **^** ' key followed by the space key won't fire proper key events either.
+
+      keyup    keyCode=0         which=0         charCode=0   
+     
+      keydown  keyCode=32  ( )   which=32  ( )   charCode=0        
+      keyup    keyCode=32  ( )   which=32  ( )   charCode=0
+
 #### Chrome 20.0 for linux
 When you hit the ' **^** ' key twice, you can get a keyCode for ' **^** '. Chrome 23.0 for Linux also shows the same behavior.
 
