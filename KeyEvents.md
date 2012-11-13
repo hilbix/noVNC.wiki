@@ -205,7 +205,7 @@ This problem won't happen with FireFox 16 for Linux.
         keyup    keyCode=18        which=18        charCode=0
 
 #### FireFox 15
-When you hit the **CTRL** key, you will get a keyup event for the key whose kectrlKey attribute is "true", which is expected to be "false." This doesn't happen on FireFox 14 or 16.
+When you hit the **CTRL** key, you will get a keyup event for the key whose ctrlKey attribute is "true", which is expected to be "false." This doesn't happen on FireFox 14 or 16.
 
         keydown  keyCode=17        which=17        charCode=0        
                  shiftKey=false ctrlKey=true  altKey=false metaKey=false
