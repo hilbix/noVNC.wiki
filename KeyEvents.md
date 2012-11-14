@@ -413,6 +413,12 @@ When you hit the ' **^** ' key twice, you can get a keyCode for ' **^** '. Chrom
       keypress keyCode=94  (^)   which=94  (^)   charCode=94  (^)  
       keyup    keyCode=192       which=192       charCode=0
 
+When you hit the tilde(~) key and the space key, it will also generate proper events.
+
+      keydown  keyCode=132 ( )   which=32  ( )   charCode=0
+      keypress keyCode=94  (^)   which=94  (^)   charCode=94  (^)  
+      keyup    keyCode=132 ( )   which=32  ( )   charCode=0
+
 #### Opera 12.10 for linux
 When you hit the ' **^** ' key twice, you will get the following events. It is completely broken.
 
