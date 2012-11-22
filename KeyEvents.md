@@ -222,7 +222,7 @@ FireFox 16 works fine like:
 #### FireFox 16 for Windows
 Most web browsers emulate ALTGR key to generate CTRL and ALT key events instead of generating a native ALTGR key event, which only Firefox 15 or later for linux supports at the day of Nov 6th 2012.
 
-When you hit the **ALTGR** and **q** keys to input **@** on a German keyboard, you will lose the keyup event for the ALT key, whose keyCode is 18.
+When you hit the **ALTGR** and **q** keys to input **@** on a German keyboard, you will lose the keyup event for the ALT key, whose keyCode is 18. FireFox 17 also has the same problem.
 
       keydown  keyCode=17        which=17        charCode=0        
       keydown  keyCode=18        which=18        charCode=0        
