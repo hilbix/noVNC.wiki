@@ -337,7 +337,7 @@ Holding a key pressed will generate the same key event repeatedly. All browsers 
       keyup    keyCode=65  (A)   which=65  (A)   charCode=undefined
 
 
-### German Keyboards
+### German Keyboard
 When you hit the **^** key twice, your browser won't generate a keypress event at the first try, and two keypress events will be fired on the second try. Hitting " **~** " and " **`** " also show the same behavior. The keyCodes are various depending on browsers. This will also happens with other European keyboards.
 
 #### FireFox 15 for Windows
@@ -427,6 +427,30 @@ When you hit the ' **^** ' key twice, you will get the following events. It is c
       keydown  keyCode=231       which=231       charCode=0        
       keypress keyCode=94  (^)   which=94  (^)   charCode=94  (^)  
       keyup    keyCode=192       which=192       charCode=0
+
+
+### Japanese Keyboard
+#### Chrome 23.0 for linux
+When you hit [ctrl + **^**] and [ctrl + 6], both of them will generate the same key events as follows:
+
+      keydown  keyCode=17        which=17        charCode=0
+      keydown  keyCode=54  (6)   which=54  (6)   charCode=0        
+      keyup    keyCode=54  (6)   which=54  (6)   charCode=0        
+      keyup    keyCode=17        which=17        charCode=0
+
+Both [ctrl + **;**] and [ctrl + **:**] also generate the same events:
+
+      keydown  keyCode=17        which=17        charCode=0
+      keydown  keyCode=186       which=186       charCode=0        
+      keyup    keyCode=186       which=186       charCode=0        
+      keyup    keyCode=17        which=17        charCode=0
+
+Both [ctrl + **@**] and [ctrl + 2] also generate the same events:
+
+      keydown  keyCode=17        which=17        charCode=0
+      keydown  keyCode=50  (2)   which=50  (2)   charCode=0        
+      keyup    keyCode=50  (2)   which=50  (2)   charCode=0        
+      keyup    keyCode=17        which=17        charCode=0
 
 
 ### IME　--- Input Method Editor
