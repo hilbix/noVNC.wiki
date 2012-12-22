@@ -338,7 +338,7 @@ Holding a key pressed will generate the same key event repeatedly. All browsers 
 
 
 ### US Keyboard
-[Ctrl + Shift + **2**] won't generate a right key event for the **2** key on any browser.
+[Ctrl + Shift + **2**] won't generate right key events for the **2** key on any browser.
 
 #### IE 9 / Firefox 17 for Windows / Chrome 23 for Windows / Chrome 12.12
 Hitting the **2** key won't generate any key events.
