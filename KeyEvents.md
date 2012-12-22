@@ -337,6 +337,29 @@ Holding a key pressed will generate the same key event repeatedly. All browsers 
       keyup    keyCode=65  (A)   which=65  (A)   charCode=undefined
 
 
+### US Keyboard
+[Ctrl + Shift + **2**] won't generate a right key event for the **2** key on any browser.
+
+#### IE 9 / Firefox 17 for Windows / Chrome 23 for Windows / Chrome 12.12
+Hitting the **2** key won't generate any key events.
+
+      keydown  keyCode=17        which=17        charCode=0
+      keydown  keyCode=16        which=16        charCode=0
+      keyup    keyCode=16        which=16        charCode=0
+      keyup    keyCode=17        which=17        charCode=0
+
+#### Firefox 17 for Linux / Chrome 22 for Linux
+Hitting the **2** key seems to generate Shift up and Shift down key events.
+
+      keydown  keyCode=17        which=17        charCode=0        
+      keydown  keyCode=16        which=16        charCode=0        
+      keyup    keyCode=16        which=16        charCode=0        
+      keydown  keyCode=16        which=16        charCode=0        
+      keyup    keyCode=16        which=16        charCode=0        
+      keyup    keyCode=17        which=17        charCode=0
+
+
+
 ### German Keyboard
 When you hit the **^** key twice, your browser won't generate a keypress event at the first try, and two keypress events will be fired on the second try. Hitting " **~** " and " **`** " also show the same behavior. The keyCodes are various depending on browsers. This will also happens with other European keyboards.
 
