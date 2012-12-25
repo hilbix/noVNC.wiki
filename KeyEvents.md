@@ -338,10 +338,10 @@ Holding a key pressed will generate the same key event repeatedly. All browsers 
 
 
 ### US Keyboard
-[Ctrl + Shift + **2**] won't generate right key events for the **2** key on any browser.
+[Ctrl + Shift + **2**] may not generate right key events for the **2** key on any browser in some conditions.
 
 #### IE 9 / Firefox 17 for Windows / Chrome 23 for Windows / Chrome 12.12
-Hitting the **2** key won't generate any key events.
+Hitting the **2** key may not generate any key events.
 
       keydown  keyCode=17        which=17        charCode=0
       keydown  keyCode=16        which=16        charCode=0
@@ -349,7 +349,7 @@ Hitting the **2** key won't generate any key events.
       keyup    keyCode=17        which=17        charCode=0
 
 #### Firefox 17 for Linux / Chrome 22 for Linux
-Hitting the **2** key seems to generate Shift up and Shift down key events.
+Hitting the **2** key may generate Shift up and Shift down key events.
 
       keydown  keyCode=17        which=17        charCode=0        
       keydown  keyCode=16        which=16        charCode=0        
