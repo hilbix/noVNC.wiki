@@ -53,6 +53,8 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 * [PocketVNC](http://www.pocketvnc.com/blog/?page_id=7): 
   PocketVNC includes noVNC and has direct WebSocket support in the server. [Blog post](http://www.pocketvnc.com/blog/?page_id=866) about the integration and architecture.
 
+* [GreenQloud](http://greenqloud.com/portfolio_category/computeqloud/): GreenQloud uses noVNC for the instance view.
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
