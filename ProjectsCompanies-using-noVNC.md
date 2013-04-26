@@ -55,6 +55,8 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 
 * [GreenQloud](http://greenqloud.com/portfolio_category/computeqloud/): GreenQloud uses noVNC for the instance view.
 
+* [PeerVNC](https://github.com/InstantWebP2P/peer-vnc): PeerVNC integrates noVNC with Node.js and iWebPP.io for peer VNC views.
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
