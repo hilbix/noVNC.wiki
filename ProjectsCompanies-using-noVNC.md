@@ -57,6 +57,8 @@ please [drop me a note](https://github.com/inbox/new/kanaka).
 
 * [PeerVNC](https://github.com/InstantWebP2P/peer-vnc): PeerVNC integrates noVNC with Node.js and iWebPP.io for peer VNC views.
 
+* [Cendio ThinLinc](https://www.cendio.com/products/thinlinc/): ThinLinc HTML5 client is based on noVNC. [HTML5 Client Feature page](https://www.cendio.com/products/thinlinc/features/html5.xhtml)
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
