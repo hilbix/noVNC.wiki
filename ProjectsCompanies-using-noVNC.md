@@ -4,7 +4,7 @@ Here is a list of projects/companies that I know of that are using
 noVNC in a released product or project. There are some
 projects/products that are in development that are not listed here
 yet. If you know of other projects or companies that are using noVNC,
-please [drop me a note](https://github.com/inbox/new/kanaka).
+please go ahead and add it to the end of the list.
 
 * [Ganeti Web Manager](http://code.osuosl.org/projects/ganeti-webmgr):
   Feature [#1935](http://code.osuosl.org/issues/1935).
