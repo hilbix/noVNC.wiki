@@ -5,6 +5,8 @@ noVNC is a browser based VNC client implemented using HTML5 technologies (Web So
 
 - [[Browser Support|Browser-support]]
 
+- [[Proxying with nginx]]
+
 - [[Projects/Companies using noVNC|ProjectsCompanies-using-noVNC]]
 
 - [[Advanced Usage|Advanced-usage]]. Generating an SSL
