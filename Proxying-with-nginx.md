@@ -34,7 +34,7 @@ server {
     <other_config>
 }
 ```
-* You'll also need to add the **noVNC** HTML + JS code somewhere, and make it point to *example.com/vncws/**. You'll need :
+* You'll also need to add the **noVNC** HTML + JS code somewhere, and make it point to **example.com/vncws/**. I've put the **noVNC** HTML/JS code at **example.com/vnc/**. The **/vnc/**folder folder looks like this:
  * [images](https://github.com/kanaka/noVNC/tree/master/images) folder
  * [include](https://github.com/kanaka/noVNC/tree/master/include) folder
  * [vnc.html](https://github.com/kanaka/noVNC/blob/master/vnc.html) or [vnc_auto.html](https://github.com/kanaka/noVNC/blob/master/vnc_auto.html) . I've used **vnc_auto.html**, but I had to provide it some special URL like **/vnc/vnc_auto.html?host=example.com/vncws/&port=80&path=?token=__vnc_token__** . This is used in OpenNebula, with another tool updating the tokens into the target folder that is handled by **websocketproxy.py** 
