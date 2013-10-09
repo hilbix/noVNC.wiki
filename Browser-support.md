@@ -2,7 +2,7 @@ noVNC should work on any browser with reasonable HTML5 support.
 In general this means:
 
 - Chrome 8
-- Firefox 3.6
+- Firefox 4
 - Safari 5
 - iOS Safari 4.2
 - Opera 11
