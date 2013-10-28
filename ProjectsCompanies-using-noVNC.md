@@ -59,6 +59,8 @@ please go ahead and add it to the end of the list.
 
 * [Cendio ThinLinc](https://www.cendio.com/products/thinlinc/): ThinLinc HTML5 client is based on noVNC. [HTML5 Client Feature page](https://www.cendio.com/products/thinlinc/features/html5.xhtml)
 
+* [cloud306](http://cloud306.com)
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
@@ -67,4 +69,3 @@ code from noVNC.
 * [Broadway (HTML5 GDK/GTK+ backend)](http://blogs.gnome.org/alexl/2011/03/15/gtk-html-backend-update/):
   uses noVNC keyboard/input handling code.
   [Commit email](http://mail.gnome.org/archives/commits-list/2011-April/msg06623.html). Source file: [broadway.js](http://git.gnome.org/browse/gtk+/tree/gdk/broadway/broadway.js).
-
