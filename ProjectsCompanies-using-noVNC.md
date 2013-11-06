@@ -20,6 +20,10 @@ please go ahead and add it to the end of the list.
   [OpenNode Management Console](http://opennode.activesys.org/about/software-included-in-opennode/).
   OMC [Screencast](http://opennode.activesys.org/about/opennode-management-console-screencast/).
 
+* [Project-FiFo](http://project-fifo.net/): used in
+  [FiFo SmartOS Cloud Orchestration Web UI](http://project-fifo.net/).
+  Demo [Screencast](http://blog.smartcore.net.au/project-fifo-0-3-smartos-cloud-screencast/).
+
 * [OpenStack](http://www.openstack.org): used in Cactus release
   of [OpenStack Compute (Nova)](http://nova.openstack.org/runnova/vncconsole.html).
   OpenStack [Screencast](http://player.vimeo.com/video/20787736?autoplay=1) with noVNC shown at about 2:17.
