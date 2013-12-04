@@ -19,6 +19,8 @@ noVNC is a browser based VNC client implemented using HTML5 technologies (Web So
 
 - [[Troubleshooting noVNC problems|Troubleshooting]]
 
+- [[Contributing Guide|Contributing]]
+
 - [[Performance Notes|Performance-notes]]
 
 - [[Keyboard Events|KeyEvents]]
