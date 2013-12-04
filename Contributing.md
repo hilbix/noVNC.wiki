@@ -16,7 +16,8 @@
 - **Support upstream**: noVNC and websockify are used by other projects with large user bases (e.g. OpenStack, Ganeti Web Manager). Try not to make changes that break upstream projects, or if you must make
   breaking changes make sure it is well documented and give plenty of warning.
 
-- **Testing**: test noVNC and websockify with multiple browsers. Test websockify with python 2.4 - 3.X. 
+- **Testing**: test noVNC and websockify with multiple browsers. Test websockify with python 2.4 - 3.X.
+               Additionally, you are encoraged to write automated unit tests using Mocha -- see [[Testing]] 
 
 
 ## Code Commit (and pull request) Checklist
