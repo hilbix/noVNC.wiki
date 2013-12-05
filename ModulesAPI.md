@@ -128,6 +128,10 @@ a synchronous rendering library and has no callback events.
         <td>onMouseMove</td> <td colspan=3>(x, y)</td>
         <td>Handler for mouse movement</td>
     </tr>
+    <tr>
+        <td>notify</td> <td colspan=3>(event)</td>
+        <td>Callback called for every mouse event</td>
+    </tr>
 </table>
 
 
@@ -165,6 +169,10 @@ a synchronous rendering library and has no callback events.
         <td>ungrab</td> <td colspan=3>()</td>
         <td>Stop capturing keyboard events</td>
     </tr>
+    <tr>
+        <td>sync</td> <td colspan=3>(event)</td>
+        <td>Inspects the supplied mouse event for information to update modifier key state</td>
+    </tr>
 
 
     <tr><td colspan=5>&nbsp;</td></tr>
@@ -175,7 +183,7 @@ a synchronous rendering library and has no callback events.
         <th>name</th><th colspan=3>parameters</th><th>description</th>
     </tr>
     <tr>
-        <td>onKeyPress</td> <td colspan=3>(keysym, down, event)</td>
+        <td>onKeyPress</td> <td colspan=3>(keysym, down)</td>
         <td>Handler for key press/release</td>
     </tr>
 </table>
