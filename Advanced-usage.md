@@ -30,8 +30,10 @@ x11vnc -forever -display :0
 * To run the python proxy directly without using launch script (to
   pass additional options for example):
 
+```
 ./utils/websockify source_port target_addr:target_port
 ./utils/websockify 8787 localhost:5901
+```
 
 * To activate the mini-webserver in websockify use the `--web DIR`
   option:
