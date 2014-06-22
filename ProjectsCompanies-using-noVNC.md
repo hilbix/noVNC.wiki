@@ -65,6 +65,8 @@ please go ahead and add it to the end of the list.
 
 * [cloud306](http://cloud306.com)
 
+* [nodilex.com](http://www.nodilex.com) Nodilex uses noVNC instead of cloudstack's built-in console
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
