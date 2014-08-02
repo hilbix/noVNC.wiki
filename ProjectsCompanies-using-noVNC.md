@@ -67,6 +67,10 @@ please go ahead and add it to the end of the list.
 
 * [nodilex.com](http://www.nodilex.com) Nodilex uses noVNC instead of cloudstack's built-in console
 
+* [digitalocean.com](http://www.digitalocean.com) Digital Ocean's console feature uses noVNC
+
+* [vr.org](http://www.vr.org) HostVirtual's console runs on noVNC
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
