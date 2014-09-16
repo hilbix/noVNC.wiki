@@ -71,6 +71,10 @@ please go ahead and add it to the end of the list.
 
 * [vr.org](http://www.vr.org) HostVirtual's console runs on noVNC
 
+* [Proxmox VE 3.3](http://proxmox.com): Proxmox VE uses noVNC to
+  implement HTML5 console. [Proxmox noVNC project repository](https://git.proxmox.com/?p=novnc-pve.git;a=summary).
+
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
