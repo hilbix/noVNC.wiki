@@ -340,11 +340,11 @@ a synchronous rendering library and has no callback events.
         <td>UltraVNC RepeaterID to connect to</td>
     </tr>
     <tr>
-        <td>viewportDrag</td> <td>bool</td> <td>RW</td> <td>['binary', 'base64']</td>
+        <td>viewportDrag</td> <td>bool</td> <td>RW</td> <td>false</td>
         <td>Move the viewport on mouse drags</td>
     </tr>
     <tr>
-        <td>wsProtocols</td> <td>str,array</td> <td>RW</td> <td>false</td>
+        <td>wsProtocols</td> <td>str,array</td> <td>RW</td> <td>['binary', 'base64']</td>
         <td>Protocols to use in the WebSocket connection</td>
     </tr>
 
