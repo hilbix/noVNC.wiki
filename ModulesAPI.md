@@ -335,7 +335,18 @@ a synchronous rendering library and has no callback events.
         <td>disconnectTimeout</td> <td>int</td> <td>RW</td> <td>3</td>
         <td>Time (in seconds) to wait for disconnection</td>
     </tr>
-
+    <tr>
+        <td>repeaterID</td> <td>str</td> <td>RW</td> <td>''</td>
+        <td>UltraVNC RepeaterID to connect to</td>
+    </tr>
+    <tr>
+        <td>viewportDrag</td> <td>bool</td> <td>RW</td> <td>['binary', 'base64']</td>
+        <td>Move the viewport on mouse drags</td>
+    </tr>
+    <tr>
+        <td>wsProtocols</td> <td>str,array</td> <td>RW</td> <td>false</td>
+        <td>Protocols to use in the WebSocket connection</td>
+    </tr>
 
     <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
