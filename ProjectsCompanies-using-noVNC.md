@@ -57,7 +57,7 @@ please go ahead and add it to the end of the list.
 * [PocketVNC](http://www.pocketvnc.com/blog/?page_id=7): 
   PocketVNC includes noVNC and has direct WebSocket support in the server. [Blog post](http://www.pocketvnc.com/blog/?page_id=866) about the integration and architecture.
 
-* [GreenQloud](http://greenqloud.com/portfolio_category/computeqloud/): GreenQloud uses noVNC for the instance view.
+* [GreenQloud](https://greenqloud.com): GreenQloud uses noVNC for the instance view.
 
 * [PeerVNC](https://github.com/InstantWebP2P/peer-vnc): PeerVNC integrates noVNC with Node.js and iWebPP.io for peer VNC views.
 
