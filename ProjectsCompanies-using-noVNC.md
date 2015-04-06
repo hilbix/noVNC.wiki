@@ -74,6 +74,8 @@ please go ahead and add it to the end of the list.
 * [Proxmox VE 3.3](http://proxmox.com): Proxmox VE uses noVNC to
   implement HTML5 console. [Proxmox noVNC project repository](https://git.proxmox.com/?p=novnc-pve.git;a=summary).
 
+* [vultr.com](http://www.vultr.com/?ref=6827771) Vultr's console feature uses noVNC
+
 
 ## Projects/Companies using parts of noVNC
 
