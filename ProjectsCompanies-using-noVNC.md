@@ -76,6 +76,7 @@ please go ahead and add it to the end of the list.
 
 * [vultr.com](http://www.vultr.com/?ref=6827771) Vultr's console feature uses noVNC
 
+* [WebSockit2me](http://headsup.webs.com) is a WebSocket to TCP gateway for noVNC and a WebSocket Telnet Client built on TclHttpd. 
 
 ## Projects/Companies using parts of noVNC
 
