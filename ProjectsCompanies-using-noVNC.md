@@ -76,7 +76,9 @@ please go ahead and add it to the end of the list.
 
 * [vultr.com](http://www.vultr.com/?ref=6827771) Vultr's console feature uses noVNC
 
-* [WebSockit2me](http://headsup.webs.com) is a WebSocket to TCP gateway for noVNC and a WebSocket Telnet Client built on TclHttpd. 
+* [WebSockit2me](http://headsup.webs.com) is a WebSocket to TCP gateway for noVNC and a WebSocket Telnet Client built on TclHttpd.
+
+* [TestChameleon](http://testchameleon.com) uses noVNC to allow clients testing their product on any virtual Desktop environment out there, inside their browser. Sometimes we use it to [play Doom on an iPhone in a virtual Windows 7](https://www.linkedin.com/pulse/things-you-can-do-testchameleon-episode-1-doom-florian-schmitt) 
 
 ## Projects/Companies using parts of noVNC
 
