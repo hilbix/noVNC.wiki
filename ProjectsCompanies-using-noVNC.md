@@ -80,6 +80,8 @@ please go ahead and add it to the end of the list.
 
 * [TestChameleon](http://testchameleon.com) uses noVNC to allow clients testing their product on any virtual Desktop environment out there, inside their browser. Sometimes we use it to [play Doom on an iPhone in a virtual Windows 7](https://www.linkedin.com/pulse/things-you-can-do-testchameleon-episode-1-doom-florian-schmitt) 
 
+* [docker-selenium](https://github.com/elgalu/docker-selenium) uses noVNC to expose html access to the running selenium browsers performing testing inside the docker containers.
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
