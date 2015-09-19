@@ -82,6 +82,8 @@ please go ahead and add it to the end of the list.
 
 * [docker-selenium](https://github.com/elgalu/docker-selenium#novnc) uses noVNC to expose html access to the running selenium browsers performing testing inside the docker containers.
 
+* [Netcapsule](https://github.com/ikreymer/netcapsule) uses noVNC to allow users to browse old websites from web archives using old browsers (running Docker containers). So far supports Netscape, Mosaic and Firefox browsers.
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
