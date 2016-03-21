@@ -84,6 +84,8 @@ please go ahead and add it to the end of the list.
 
 * [Netcapsule](https://github.com/ikreymer/netcapsule) uses noVNC to allow users to browse old websites from web archives using old browsers (running Docker containers). So far supports Netscape, Mosaic and Firefox browsers.
 
+* [Dexter Industries](https://github.com/DexterInd/Raspbian_For_Robots) uses noVNC to allow educational users of the Raspberry Pi to control robots through their browser.
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
