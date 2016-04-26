@@ -6,7 +6,7 @@ In general this means:
 - Safari 5
 - iOS Safari 4.2
 - Opera 11
-- IE 9
+- IE 10
 - Chrome Frame on IE 6-8 
 
 The older v0.1 release of noVNC has some support for older browsers
