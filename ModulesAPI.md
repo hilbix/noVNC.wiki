@@ -368,7 +368,7 @@ a synchronous rendering library and has no callback events.
         <td>Send password after onPasswordRequired event</td>
     </tr>
     <tr>
-        <td>sendCtrlAltDel</td> <td colspan=3>(passwd)</td>
+        <td>sendCtrlAltDel</td> <td colspan=3>()</td>
         <td>Send Ctrl-Alt-Del key sequence</td>
     </tr>
     <tr>
