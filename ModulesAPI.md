@@ -63,11 +63,10 @@ the 2D canvas.
 ### Callbacks
 
 Each of the modules has certain events that can be hooked with
-callback functions. For the Mouse, Keyboard and RFB classes
+callback functions. For the Mouse, Keyboard, Display and RFB classes
 the callback functions are assigned to configuration attributes. The
 WebSock module has a method named 'on' that takes two parameters: the
-callback event name, and the callback function. The Display module is
-a synchronous rendering library and has no callback events.
+callback event name, and the callback function.
 
 
 #### Mouse Module
@@ -287,6 +286,18 @@ a synchronous rendering library and has no callback events.
         <td>Restore default cursor appearance</td>
     </tr>
 
+
+    <tr><td colspan=5>&nbsp;</td></tr>
+    <tr>
+        <td colspan=5><em>Callbacks</em></td>
+    </tr>
+    <tr>
+        <th>name</th><th colspan=3>parameters</th><th>description</th>
+    </tr>
+    <tr>
+        <td>onFlush</td> <td colspan=3>()</td>
+        <td>A display flush has been requested and we are now ready to resume FBU processing</td>
+    </tr>
 </table>
 
 
