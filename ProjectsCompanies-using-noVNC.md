@@ -61,7 +61,7 @@ please go ahead and add it to the end of the list.
 
 * [PeerVNC](https://github.com/InstantWebP2P/peer-vnc): PeerVNC integrates noVNC with Node.js and iWebPP.io for peer VNC views.
 
-* [Cendio ThinLinc](https://www.cendio.com/products/thinlinc/): ThinLinc HTML5 client is based on noVNC. [HTML5 Client Feature page](https://www.cendio.com/products/thinlinc/features/html5.xhtml)
+* [ThinLinc](https://www.cendio.com/products/thinlinc/): Cendio's ThinLinc HTML5 client is based on noVNC. [HTML5 Client Feature page](https://www.cendio.com/products/thinlinc/features/html5.xhtml)
 
 * [cloud306](http://cloud306.com)
 
