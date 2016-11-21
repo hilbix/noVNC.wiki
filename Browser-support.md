@@ -9,6 +9,9 @@ In general this means:
 - IE 11
 - Edge 12
 
+The major limiting factors are the HTML5 features Canvas, WebSockets
+and Typed Arrays.
+
 The older v0.1 release of noVNC has some support for older browsers
 (e.g. Firefox 3.0, Chrome 4-7, Opera 10). Testing results for v0.1
 can be found at [[Browser Support v0.1|Browser-support-0.1]].
