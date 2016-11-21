@@ -21,6 +21,8 @@ noVNC is a browser based VNC client implemented using HTML5 technologies (Web So
 
 - [[Testing]]
 
+- [[Translations]] - Localization of javascript and HTML, how to add and modify.
+
 - [[Proxying with nginx]]
 
 - [[Performance Notes|Performance-notes]]
