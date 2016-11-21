@@ -42,4 +42,4 @@ How to compile a Windows Executable.
 
 - [Online demo/playback](http://kanaka.github.com/noVNC/demo1.html)
 
-
+- [Encrypted Connections](https://github.com/kanaka/websockify/wiki/Encrypted-Connections)
