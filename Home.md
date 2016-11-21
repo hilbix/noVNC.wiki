@@ -3,35 +3,36 @@ noVNC is a browser based VNC client implemented using HTML5 technologies (Web So
 
 ### Wiki Pages
 
-- [[Browser Support|Browser-support]]
+- [[Browser Support|Browser-support]] - Minimum requirements of browser versions
 
-- [[Projects/Companies using noVNC|ProjectsCompanies-using-noVNC]]
+- [[Projects/Companies|Projects and companies-using-noVNC]] - An extensive list of projects and
+companies that use noVNC
 
-- [[Modules/API|ModulesAPI]] - The library modules that make up
-  noVNC and their Javascript API.
+- [[Modules/API|Modules API]] - The library modules that make up noVNC and their Javascript API.
 
-- [[Integrating noVNC|Integration]] into existing projects.
+- [[Integration]] - How to make noVNC work in existing projects.
 
-- [[Troubleshooting noVNC problems|Troubleshooting]]
+- [[Troubleshooting]] - How to troubleshoot noVNC problems
 
 - [[Advanced Usage|Advanced-usage]] - Generating an SSL
   certificate, starting a VNC server, advanced websockify usage, etc.
 
-- [[Contributing Guide|Contributing]]
+- [[Contributing]] - Guide for people who want to contribute to noVNC. 
 
-- [[Testing]]
+- [[Testing]] - How to run and write tests for noVNC.
 
 - [[Translations]] - Localization of javascript and HTML, how to add and modify.
 
-- [[Proxying with nginx]]
+- [[Proxying with nginx]] - How to get noVNC to work with nginx reverse proxy.
 
-- [[Performance Notes|Performance-notes]]
+- [[Performance|Performance-notes]] - Notes on performance in different cases.
 
-- [[Keyboard Events|KeyEvents]]
+- [[Keyboard Events|KeyEvents]] - Some notes about noVNC keyboard event handling.
 
-- [Compiling Windows Executable](https://github.com/kanaka/websockify/wiki/Compiling-Websockify-as-Windows-Executable)
+- [Windows Executable](https://github.com/kanaka/websockify/wiki/Compiling-Websockify-as-Windows-Executable) - How 
+to compile a Windows Executable.
 
-- [Windows Websockify Service Readme](https://github.com/kanaka/websockify/wiki/Windows-Websockify-Service)
+- [Windows Service](https://github.com/kanaka/websockify/wiki/Windows-Websockify-Service) - Readme for "noVNC Websocket Service.exe" for Windows.
 
 ### Other noVNC pages:
 
