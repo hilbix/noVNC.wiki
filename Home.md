@@ -5,21 +5,23 @@ noVNC is a browser based VNC client implemented using HTML5 technologies (Web So
 
 - [[Browser Support|Browser-support]]
 
-- [[Proxying with nginx]]
-
 - [[Projects/Companies using noVNC|ProjectsCompanies-using-noVNC]]
 
-- [[Advanced Usage|Advanced-usage]]. Generating an SSL
-  certificate, starting a VNC server, advanced websockify usage, etc.
-
-- [[Modules/API|ModulesAPI]]. The library modules that make up
+- [[Modules/API|ModulesAPI]] - The library modules that make up
   noVNC and their Javascript API.
 
 - [[Integrating noVNC|Integration]] into existing projects.
 
 - [[Troubleshooting noVNC problems|Troubleshooting]]
 
+- [[Advanced Usage|Advanced-usage]] - Generating an SSL
+  certificate, starting a VNC server, advanced websockify usage, etc.
+
 - [[Contributing Guide|Contributing]]
+
+- [[Testing]]
+
+- [[Proxying with nginx]]
 
 - [[Performance Notes|Performance-notes]]
 
@@ -28,8 +30,6 @@ noVNC is a browser based VNC client implemented using HTML5 technologies (Web So
 - [Compiling Windows Executable](https://github.com/kanaka/websockify/wiki/Compiling-Websockify-as-Windows-Executable)
 
 - [Windows Websockify Service Readme](https://github.com/kanaka/websockify/wiki/Windows-Websockify-Service)
-
-- [[Testing]]
 
 ### Other noVNC pages:
 
