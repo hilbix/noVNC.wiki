@@ -26,7 +26,7 @@ The general rule is *Do the work up front to make code changes understandable/ma
 
 - **Code style**: match the current coding style of the file(s) you are working on.
 
-- **Modular**: keep the code modular. Do not violate API, modularity, and logical layering of the project. See [ModulesAPI](https://github.com/kanaka/noVNC/wiki/ModulesAPI). For example, DOM manipulation should be limited to `include/webutil.js` and `include/ui.js`.
+- **Modular**: keep the code modular. Do not violate API, modularity, and logical layering of the project. See [Modules API](https://github.com/kanaka/noVNC/wiki/Modules-API). For example, DOM manipulation should be limited to `include/webutil.js` and `include/ui.js`.
 
 - **Commit size**: each commit should represent a single logical change to the code base. A pull request or push can have multiple commits that represent a larger collection of functionality, but each commit should represent just one change if possible. Each commit should also be functional (i.e. pass testing) so that reverting and bisecting is possible.
 
