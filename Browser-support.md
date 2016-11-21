@@ -3,11 +3,11 @@ In general this means:
 
 - Chrome 8
 - Firefox 4
-- Safari 5
-- iOS Safari 4.2
-- Opera 11
-- IE 10
-- Chrome Frame on IE 6-8 
+- Safari 6
+- iOS Safari 5.1
+- Opera 12
+- IE 11
+- Edge 12
 
 The older v0.1 release of noVNC has some support for older browsers
 (e.g. Firefox 3.0, Chrome 4-7, Opera 10). Testing results for v0.1
