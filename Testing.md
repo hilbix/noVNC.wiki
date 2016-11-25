@@ -32,15 +32,17 @@ The following NPM packages are needed to run the Mocha tests:
 
 - chai (*must* be installed locally, used in tests)
 - mocha (*must* be installed locally, used in tests)
+- sinon (*must* be installed locally, used in tests)
+- sinon-chai (*must* be installed locally, used in tests)
 - ansi (used in `run_from_console.js`)
 - commander (used in `run_from_console.js`)
 - temp (used in `run_from_console.js`)
+- open (used in `run_from_console.js for the -o option)
 
 Additionally, you will have to choose an environment for the `run_from_console.js` tool.  The default environment is CasperJS, which uses an isolated WebKit-based environment to realistically simulate a browser environment.  To use CapserJS, you will need the following packages:
 
 - casperjs (*must* be installed locally)
-- phantomjs
-- phantom
+- phantomjs-prebuilt
 - spooky
 
 The other environment is ZombieJS.  ZombieJS is written purely in Javascript, and creates a fake DOM, so it is more lightweight, but less realistic.  To use ZombieJS, you need to pass the `-p zombie` option to the `run_from_console.js` tool, and need the following packages:
