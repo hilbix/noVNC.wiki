@@ -24,6 +24,7 @@ In Nginx you need 3 items in your config:
     server {
         listen 80;
         server_name example.com;
+        proxy_read_timeout 61s;
         <other_config>
         location /websockify {
               proxy_http_version 1.1;
@@ -32,6 +33,8 @@ In Nginx you need 3 items in your config:
               proxy_set_header Connection "upgrade";
         }
     ```
+    As seen above, it is recommended to set a _proxy_read_timeout_ greater than 60 seconds which is the default value. If not set you can end up in a race-condition which could cause a disconnection after inactivity longer than a minute. Read more [here](http://nginx.org/en/docs/http/websocket.html).
+
 3. A path to your base URL, where you want it to show up.
     ```
         location /vncws/ {
