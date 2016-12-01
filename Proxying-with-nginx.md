@@ -24,16 +24,21 @@ In Nginx you need 3 items in your config:
     server {
         listen 80;
         server_name example.com;
-        proxy_read_timeout 61s;
         <other_config>
         location /websockify {
               proxy_http_version 1.1;
               proxy_pass http://vnc_proxy/;
               proxy_set_header Upgrade $http_upgrade;
               proxy_set_header Connection "upgrade";
+
+              # VNC connection timeout
+              proxy_read_timeout 61s;
+
+              # Disable cache
+              proxy_buffering off
         }
     ```
-    As seen above, it is recommended to set a _proxy_read_timeout_ greater than 60 seconds which is the default value. If not set you can end up in a race-condition which could cause a disconnection after inactivity longer than a minute. Read more [here](http://nginx.org/en/docs/http/websocket.html).
+    As seen above, it is recommended to set a _proxy_read_timeout_ greater than 60 seconds which is the default value. If not set you can end up in a race-condition which could cause a disconnection after inactivity longer than a minute. Read more [here](http://nginx.org/en/docs/http/websocket.html). To avoid unnecessary caching of the VNC stream _proxy_buffering_ should be set to off.
 
 3. A path to your base URL, where you want it to show up.
     ```
