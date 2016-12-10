@@ -85,7 +85,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 * [Dexter Industries](https://github.com/DexterInd/Raspbian_For_Robots) uses noVNC to allow educational users of the Raspberry Pi to control robots through their browser.
 
 * [Cloud-Bricks.net](https://www.cloud-bricks.net) uses noVNC to provide Web Access to their Virtual Machine Screens
-Demo [video](https://www.youtube.com/watch?v=yMb13chCGu8)
+ [Demo video](https://www.youtube.com/watch?v=yMb13chCGu8)
 
 ## Projects/Companies using parts of noVNC
 
