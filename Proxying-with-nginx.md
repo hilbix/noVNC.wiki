@@ -35,7 +35,7 @@ In Nginx you need 3 items in your config:
               proxy_read_timeout 61s;
 
               # Disable cache
-              proxy_buffering off
+              proxy_buffering off;
         }
     ```
     As seen above, it is recommended to set a _proxy_read_timeout_ greater than 60 seconds which is the default value. If not set you can end up in a race-condition which could cause a disconnection after inactivity longer than a minute. Read more [here](http://nginx.org/en/docs/http/websocket.html). To avoid unnecessary caching of the VNC stream _proxy_buffering_ should be set to off.
