@@ -545,7 +545,7 @@ are reported.
 
 <table>
     <tr>
-        <td colspan=2><em>Running States</em></td>
+        <td colspan=2><em>Connection States</em></td>
     </tr>
     <tr>
         <th>state</th> <th>description</th>
@@ -562,6 +562,7 @@ are reported.
     <tr>
         <td>disconnected</td> <td>disconnected - permanent end-state for this RFB object</td>
     </tr>
+</table>
 
 **RFB onFBUReceive and on FBUComplete callback details**
 
