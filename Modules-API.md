@@ -226,6 +226,10 @@ callback event name, and the callback function.
         <td>Display area scale factor 0.0 - 1.0</td>
     </tr>
     <tr>
+        <td>viewport</td> <td>bool</td> <td>RW</td> <td>false</td>
+        <td>Use viewport clipping</td>
+    </tr>
+    <tr>
         <td>width</td> <td>int</td> <td>RO</td> <td></td>
         <td>Display area width</td>
     </tr>
@@ -234,8 +238,16 @@ callback event name, and the callback function.
         <td>Display area height</td>
     </tr>
     <tr>
-        <td>render_mode</td> <td>str</td> <td>RO</td> <td></td>
+        <td>render_mode</td> <td>str</td> <td>RO</td> <td>''</td>
         <td>Canvas rendering mode</td>
+    </tr>
+    <tr>
+        <td>prefer_js</td> <td>str</td> <td>RW</td> <td></td>
+        <td>Prefer JavaScript over canvas methods</td>
+    </tr>
+    <tr>
+        <td>cursor_uri</td> <td>raw</td> <td>RW</td> <td></td>
+        <td>Can we render cursor using data URI</td>
     </tr>
 
 
@@ -247,40 +259,80 @@ callback event name, and the callback function.
         <th>name</th><th colspan=3>parameters</th><th>description</th>
     </tr>
     <tr>
+        <td>viewportChangePos</td> <td colspan=3>(deltaX, deltaY)</td>
+        <td>Move the viewport relative to the current location</td>
+    </tr>
+    <tr>
+        <td>viewportChangeSize</td> <td colspan=3>(width, height)</td>
+        <td>Change size of the viewport</td>
+    </tr>
+    <tr>
+        <td>absX</td> <td colspan=3>(x)</td>
+        <td>Return X relative to the remote display</td>
+    </tr>
+    <tr>
+        <td>absY</td> <td colspan=3>(y)</td>
+        <td>Return Y relative to the remote display</td>
+    </tr>
+    <tr>
         <td>resize</td> <td colspan=3>(width, height)</td>
         <td>Set width and height</td>
+    </tr>
+    <tr>
+        <td>flip</td> <td colspan=3>(from_queue)</td>
+        <td>Update the visible canvas with the contents of the rendering canvas</td>
     </tr>
     <tr>
         <td>clear</td> <td colspan=3>()</td>
         <td>Clear the display (show logo if set)</td>
     </tr>
     <tr>
-        <td>fillRect</td> <td colspan=3>(x, y, width, height, color)</td>
+        <td>pending</td> <td colspan=3>()</td>
+        <td>Check if there are waiting items in the render queue</td>
+    </tr>
+    <tr>
+        <td>flush</td> <td colspan=3>()</td>
+        <td>Resume processing the render queue unless it's empty</td>
+    </tr>
+    <tr>
+        <td>fillRect</td> <td colspan=3>(x, y, width, height, color, from_queue)</td>
         <td>Draw a filled in rectangle</td>
     </tr>
     <tr>
-        <td>copyImage</td> <td colspan=3>(x1, y1, x2, y2, width, height)</td>
+        <td>copyImage</td> <td colspan=3>(old_x, old_y, new_x, new_y, width, height, from_queue)</td>
         <td>Copy a rectangular area</td>
     </tr>
     <tr>
-        <td>getTile</td> <td colspan=3>(x, y, width, height, color)</td>
-        <td>Get tile from display and prefill it with the color</td>
+        <td>imageRect</td> <td colspan=3>(x, y, mime, arr)</td>
+        <td>Draw a rectangle with an image</td>
     </tr>
     <tr>
-        <td>setSubTile</td> <td colspan=3>(tile, x, y, w, h, color)</td>
-        <td>Fill a rectangle within the given tile</td>
+        <td>startTile</td> <td colspan=3>(x, y, width, height, color)</td>
+        <td>Begin updating a tile</td>
     </tr>
     <tr>
-        <td>putTile</td> <td colspan=3>(tile)</td>
-        <td>Draw the tile back to the display</td>
+        <td>subTile</td> <td colspan=3>(tile, x, y, w, h, color)</td>
+        <td>Update a sub-rectangle within the given tile</td>
     </tr>
     <tr>
-        <td>blitImage</td> <td colspan=3>(x, y, width, height, pixels, offset)</td>
+        <td>finishTile</td> <td colspan=3>()</td>
+        <td>Draw the current tile to the display</td>
+    </tr>
+    <tr>
+        <td>blitImage</td> <td colspan=3>(x, y, width, height, arr, offset, from_queue)</td>
         <td>Blit pixels (of R,G,B,A or colourMap indexes) to the display</td>
     </tr>
     <tr>
-        <td>blitStringImage</td> <td colspan=3>(str, x, y)</td>
-        <td>Blit URL encoded image in str to display</td>
+        <td>blitRgbImage</td> <td colspan=3>(x, y, width, height, arr, offset, from_queue)</td>
+        <td>Blit RGB encoded image to display</td>
+    </tr>
+    <tr>
+        <td>blitRgbxImage</td> <td colspan=3>(x, y, width, height, arr, offset, from_queue)</td>
+        <td>Blit RGBX encoded image to display</td>
+    </tr>
+    <tr>
+        <td>drawImage</td> <td colspan=3>(img, x, y)</td>
+        <td>Draw image and track damage</td>
     </tr>
     <tr>
         <td>changeCursor</td> <td colspan=3>(pixels, mask, hotx, hoty, w, h)</td>
@@ -289,6 +341,18 @@ callback event name, and the callback function.
     <tr>
         <td>defaultCursor</td> <td colspan=3>()</td>
         <td>Restore default cursor appearance</td>
+    </tr>
+    <tr>
+        <td>disableLocalCursor</td> <td colspan=3>()</td>
+        <td>Disable local (client-side) cursor</td>
+    </tr>
+    <tr>
+        <td>clippingDisplay</td> <td colspan=3>()</td>
+        <td>Check if the remote display is larger than the client display</td>
+    </tr>
+    <tr>
+        <td>autoscale</td> <td colspan=3>(containerWidth, containerHeight, downscaleOnly)</td>
+        <td>Scale the display</td>
     </tr>
 
 
