@@ -385,7 +385,7 @@ callback event name, and the callback function.
         <td>Canvas element for rendering (passed to Display and Mouse)</td>
     </tr>
     <tr>
-        <td>focusContainer</td> <td>DOM</td> <td>WO</td> <td>true</td>
+        <td>focusContainer</td> <td>DOM</td> <td>WO</td> <td>document</td>
         <td>DOM element that captures keyboard input (passed to Keyboard)</td>
     </tr>
     <tr>
@@ -405,13 +405,20 @@ callback event name, and the callback function.
         <td>Request shared VNC mode</td>
     </tr>
     <tr>
-        <td>connectTimeout</td> <td>int</td> <td>RW</td> <td>2/5</td>
-        <td>Time (in seconds) to wait for connection (longer default
-        for Flash Websock)</td>
+        <td>view_only</td> <td>bool</td> <td>RW</td> <td>false</td>
+        <td>Disable client mouse/keyboard</td>
+    </tr>
+    <tr>
+        <td>xvp_password_sep</td> <td>str</td> <td>RW</td> <td>'@'</td>
+        <td>Separator for XVP password fields</td>
     </tr>
     <tr>
         <td>disconnectTimeout</td> <td>int</td> <td>RW</td> <td>3</td>
         <td>Time (in seconds) to wait for disconnection</td>
+    </tr>
+    <tr>
+        <td>wsProtocols</td> <td>arr</td> <td>RW</td> <td>['binary']</td>
+        <td>Protocols to use in the WebSocket connection</td>
     </tr>
     <tr>
         <td>repeaterID</td> <td>str</td> <td>RW</td> <td>''</td>
@@ -420,10 +427,6 @@ callback event name, and the callback function.
     <tr>
         <td>viewportDrag</td> <td>bool</td> <td>RW</td> <td>false</td>
         <td>Move the viewport on mouse drags</td>
-    </tr>
-    <tr>
-        <td>wsProtocols</td> <td>str,array</td> <td>RW</td> <td>['binary', 'base64']</td>
-        <td>Protocols to use in the WebSocket connection</td>
     </tr>
 
     <tr><td colspan=5>&nbsp;</td></tr>
@@ -434,8 +437,8 @@ callback event name, and the callback function.
         <th>name</th><th colspan=3>parameters</th><th>description</th>
     </tr>
     <tr>
-        <td>connect</td> <td colspan=3>(host, port, password)</td>
-        <td>Connect to the given host:port. Optional password.</td>
+        <td>connect</td> <td colspan=3>(host, port, password, path)</td>
+        <td>Connect to the given host:port/path. Optional password and path.</td>
     </tr>
     <tr>
         <td>disconnect</td> <td colspan=3>()</td>
@@ -443,19 +446,39 @@ callback event name, and the callback function.
     </tr>
     <tr>
         <td>sendPassword</td> <td colspan=3>(passwd)</td>
-        <td>Send password after onPasswordRequired event</td>
+        <td>Send password after onPasswordRequired callback</td>
     </tr>
     <tr>
         <td>sendCtrlAltDel</td> <td colspan=3>()</td>
         <td>Send Ctrl-Alt-Del key sequence</td>
     </tr>
     <tr>
-        <td>sendKey</td> <td colspan=3>(code, down)</td>
-        <td>Send a key code event. If down not specified, send a down and up event.</td>
+        <td>xvpOp</td> <td colspan=3>(ver, op)</td>
+        <td>Send a XVP operation (2=shutdown, 3=reboot, 4=reset)</td>
+    </tr>
+    <tr>
+        <td>xvpShutdown</td> <td colspan=3>()</td>
+        <td>Send XVP shutdown.</td>
+    </tr>
+    <tr>
+        <td>xvpReboot</td> <td colspan=3>()</td>
+        <td>Send XVP reboot.</td>
+    </tr>
+    <tr>
+        <td>xvpReset</td> <td colspan=3>()</td>
+        <td>Send XVP reset.</td>
+    </tr>
+    <tr>
+        <td>sendKey</td> <td colspan=3>(keysym, down)</td>
+        <td>Send a key press event. If down not specified, send a down and up event.</td>
     </tr>
     <tr>
         <td>clipboardPasteFrom</td> <td colspan=3>(text)</td>
         <td>Send a clipboard paste event</td>
+    </tr>
+    <tr>
+        <td>requestDesktopSize</td> <td colspan=3>(width, height)</td>
+        <td>Send a request to change the remote desktop size.</td>
     </tr>
 
 
@@ -467,12 +490,20 @@ callback event name, and the callback function.
         <th>name</th><th colspan=3>parameters</th><th>description</th>
     </tr>
     <tr>
-        <td>onUpdateState</td> <td colspan=3>(rfb, state, oldstate, statusMsg)</td>
-        <td>RFB state update/change (see details below)</td>
+        <td>onUpdateState</td> <td colspan=3>(rfb, state, oldstate)</td>
+        <td>Connection state change (see details below)</td>
     </tr>
     <tr>
-        <td>onPasswordRequired</td> <td colspan=3>(rfb)</td>
-        <td>VNC password is required (use sendPassword)</td>
+        <td>onNotification</td> <td colspan=3>(rfb, msg, level, options)</td>
+        <td>Notification for the UI (optional options)</td>
+    </tr>
+    <tr>
+        <td>onDisconnected</td> <td colspan=3>(rfb, reason)</td>
+        <td>Disconnection finished with an optional reason. No reason specified means normal disconnect.</td>
+    </tr>
+    <tr>
+        <td>onPasswordRequired</td> <td colspan=3>(rfb, msg)</td>
+        <td>VNC password is required (use sendPassword), optionally comes with a message.</td>
     </tr>
     <tr>
         <td>onClipboard</td> <td colspan=3>(rfb, text)</td>
@@ -490,6 +521,18 @@ callback event name, and the callback function.
         <td>onFBUComplete</td> <td colspan=3>(rfb, fbu)</td>
         <td>RFB FBU received and processed (see details below)</td>
     </tr>
+    <tr>
+        <td>onFBResize</td> <td colspan=3>(rfb, width, height)</td>
+        <td>Frame buffer (remote desktop) size changed</td>
+    </tr>
+    <tr>
+        <td>onDesktopName</td> <td colspan=3>(rfb, name)</td>
+        <td>VNC desktop name recieved</td>
+    </tr>
+    <tr>
+        <td>onXvpInit</td> <td colspan=3>(version)</td>
+        <td>XVP extensions active for this connection.</td>
+    </tr>
 
 </table>
 
@@ -497,8 +540,8 @@ callback event name, and the callback function.
 **RFB onUpdateState callback details**
 
 The RFB module has an 'onUpdateState' callback that is invoked after
-the noVNC page and/or protocol state changes. Here is a list of the
-states that are reported.
+the noVNC connection state changes. Here is a list of the states that
+are reported.
 
 <table>
     <tr>
@@ -508,54 +551,17 @@ states that are reported.
         <th>state</th> <th>description</th>
     </tr>
     <tr>
-        <td>loaded</td> <td>page load, similar to disconnected</td>
+        <td>connecting</td> <td>starting to connect</td>
     </tr>
     <tr>
-        <td>disconnected</td> <td>idle unconnected state</td>
+        <td>connected</td> <td>connected normally</td>
     </tr>
     <tr>
-        <td>connect</td> <td>starting to connect (to ProtocolVersion)</td>
+        <td>disconnecting</td> <td>starting to disconnect</td>
     </tr>
     <tr>
-        <td>normal</td> <td>connected</td>
+        <td>disconnected</td> <td>disconnected - permanent end-state for this RFB object</td>
     </tr>
-    <tr>
-        <td>disconnect</td> <td>starting to disconnect</td>
-    </tr>
-    <tr>
-        <td>failed</td> <td>abnormal disconnect</td>
-    </tr>
-    <tr>
-        <td>fatal</td> <td>failed to load page, or fatal error</td>
-    </tr>
-
-    <tr><td colspan=2>&nbsp;</td></tr>
-    <tr>
-        <td colspan=2><em>RFB Protocol Initialization States</em></td>
-    </tr>
-    <tr>
-        <th>state</th> <th>description</th>
-    </tr>
-    <tr>
-        <td>ProtocolVersion</td> <td>first server response</td>
-    </tr>
-    <tr>
-        <td>Security</td> <td></td>
-    </tr>
-    <tr>
-        <td>Authentication</td> <td></td>
-    </tr>
-    <tr>
-        <td>password</td> <td>same as onPasswordRequired (not part of RFB)</td>
-    </tr>
-    <tr>
-        <td>SecurityResult</td> <td></td>
-    </tr>
-    <tr>
-        <td>ServerInitialization</td> <td>accepted by server (to normal)</td>
-    </tr>
-</table>
-
 
 **RFB onFBUReceive and on FBUComplete callback details**
 
