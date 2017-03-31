@@ -87,6 +87,8 @@ are using noVNC, please go ahead and add it to the end of the list.
 * [Cloud-Bricks.net](https://www.cloud-bricks.net) uses noVNC to provide Web Access to their Virtual Machine Screens
  [Demo video](https://www.youtube.com/watch?v=yMb13chCGu8)
 
+* [Xen Orchestra](https://xen-orchestra.com/oldforum/85-vm-console-keymap/0) use noVNC for Web CLI for their management interface for VMs based on Citrix XenServer
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
