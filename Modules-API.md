@@ -96,8 +96,6 @@ callback event name, and the callback function.
         <td>Button mask (1, 2, 4) for which click to send on touch
             devices. 0 means ignore clicks.</td>
     </tr>
-
-
     <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
         <td colspan=5><em>Methods</em></td>
@@ -113,8 +111,6 @@ callback event name, and the callback function.
         <td>ungrab</td> <td colspan=3>()</td>
         <td>Stop capturing mouse events</td>
     </tr>
-
-
     <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
         <td colspan=5><em>Callbacks</em></td>
@@ -155,7 +151,6 @@ callback event name, and the callback function.
         <td>focused</td> <td>bool</td> <td>RW</td> <td>document</td>
         <td>Capture and send mouse key events</td>
     </tr>
-
     <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
         <td colspan=5><em>Methods</em></td>
@@ -175,8 +170,6 @@ callback event name, and the callback function.
         <td>sync</td> <td colspan=3>(event)</td>
         <td>Inspects the supplied mouse event for information to update modifier key state</td>
     </tr>
-
-
     <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
         <td colspan=5><em>Callbacks</em></td>
@@ -249,8 +242,6 @@ callback event name, and the callback function.
         <td>cursor_uri</td> <td>raw</td> <td>RW</td> <td></td>
         <td>Can we render cursor using data URI</td>
     </tr>
-
-
     <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
         <td colspan=5><em>Methods</em></td>
@@ -354,8 +345,6 @@ callback event name, and the callback function.
         <td>autoscale</td> <td colspan=3>(containerWidth, containerHeight, downscaleOnly)</td>
         <td>Scale the display</td>
     </tr>
-
-
     <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
         <td colspan=5><em>Callbacks</em></td>
@@ -428,7 +417,6 @@ callback event name, and the callback function.
         <td>viewportDrag</td> <td>bool</td> <td>RW</td> <td>false</td>
         <td>Move the viewport on mouse drags</td>
     </tr>
-
     <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
         <td colspan=5><em>Methods</em></td>
@@ -480,8 +468,6 @@ callback event name, and the callback function.
         <td>requestDesktopSize</td> <td colspan=3>(width, height)</td>
         <td>Send a request to change the remote desktop size.</td>
     </tr>
-
-
     <tr><td colspan=5>&nbsp;</td></tr>
     <tr>
         <td colspan=5><em>Callbacks</em></td>
@@ -533,7 +519,6 @@ callback event name, and the callback function.
         <td>onXvpInit</td> <td colspan=3>(version)</td>
         <td>XVP extensions active for this connection.</td>
     </tr>
-
 </table>
 
 
