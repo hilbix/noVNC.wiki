@@ -195,14 +195,6 @@ callback event name, and the callback function.
         <td>Logo to display when cleared: {"width": width, "height": height, "type": mime-type, "data": data}</td>
     </tr>
     <tr>
-        <td>true_color</td> <td>bool</td> <td>RW</td> <td>true</td>
-        <td>Use true-color pixel data</td>
-    </tr>
-    <tr>
-        <td>colourMap</td> <td>array</td> <td>RW</td> <td>[]</td>
-        <td>Colour map array (when not true color)</td>
-    </tr>
-    <tr>
         <td>scale</td> <td>float</td> <td>RW</td> <td>1.0</td>
         <td>Display area scale factor 0.0 - 1.0</td>
     </tr>
@@ -299,7 +291,7 @@ callback event name, and the callback function.
     </tr>
     <tr>
         <td>blitImage</td> <td colspan=3>(x, y, width, height, arr, offset, from_queue)</td>
-        <td>Blit pixels (of R,G,B,A or colourMap indexes) to the display</td>
+        <td>Blit pixels (of R,G,B,A) to the display</td>
     </tr>
     <tr>
         <td>blitRgbImage</td> <td colspan=3>(x, y, width, height, arr, offset, from_queue)</td>
@@ -368,10 +360,6 @@ callback event name, and the callback function.
     <tr>
         <td>encrypt</td> <td>bool</td> <td>RW</td> <td>false</td>
         <td>Use TLS/SSL encryption</td>
-    </tr>
-    <tr>
-        <td>true_color</td> <td>bool</td> <td>RW</td> <td>true</td>
-        <td>Request true-color pixel data from server</td>
     </tr>
     <tr>
         <td>local_cursor</td> <td>bool</td> <td>RW</td> <td>false</td>
