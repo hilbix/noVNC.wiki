@@ -200,7 +200,7 @@ callback event name, and the callback function.
     </tr>
     <tr>
         <td>logo</td> <td>raw</td> <td>RW</td> <td></td>
-        <td>Logo to display when cleared: {"width": width, "height": height, "data": data}</td>
+        <td>Logo to display when cleared: {"width": width, "height": height, "type": mime-type, "data": data}</td>
     </tr>
     <tr>
         <td>true_color</td> <td>bool</td> <td>RW</td> <td>true</td>
