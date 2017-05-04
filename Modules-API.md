@@ -88,10 +88,6 @@ callback event name, and the callback function.
         <td>Capture and send mouse clicks/movement</td>
     </tr>
     <tr>
-        <td>scale</td> <td>float</td> <td>RW</td> <td>1.0</td>
-        <td>Viewport scale factor 0.0 - 1.0</td>
-    </tr>
-    <tr>
         <td>touchButton</td> <td>int</td> <td>RW</td> <td>1</td>
         <td>Button mask (1, 2, 4) for which click to send on touch
             devices. 0 means ignore clicks.</td>
