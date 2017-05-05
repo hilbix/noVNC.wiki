@@ -4,6 +4,8 @@ Here is a list of projects/companies that we know of that are using noVNC in a
 released product or project. If you know of other projects or companies that
 are using noVNC, please go ahead and add it to the end of the list.
 
+* [Tux.io](https://tux.io)
+
 * [Ganeti Web Manager](http://code.osuosl.org/projects/ganeti-webmgr):
   Feature [#1935](http://code.osuosl.org/issues/1935).
 
