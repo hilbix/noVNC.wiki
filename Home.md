@@ -1,5 +1,4 @@
-noVNC is a browser based VNC client implemented using HTML5 technologies (Web Sockets, Canvas) with encryption (wss://) support.
-
+[noVNC](http://novnc.com) is a browser based VNC client implemented using HTML5 technologies (Web Sockets, Canvas) with encryption (wss://) support.
 
 ### Wiki Pages
 
@@ -35,6 +34,8 @@ How to compile a Windows Executable.
 - [Windows Service](https://github.com/novnc/websockify/wiki/Windows-Websockify-Service) - Readme for "noVNC Websocket Service.exe" for Windows.
 
 ### Other noVNC pages:
+
+- [**noVNC.com**](http://novnc.com)
 
 - [README](https://github.com/novnc/noVNC/blob/master/README.md)
 
