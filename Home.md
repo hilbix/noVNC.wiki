@@ -29,17 +29,15 @@ advanced Websockify usage, etc.
 
 - [[Keyboard Events|KeyEvents]] - Some notes about noVNC keyboard event handling.
 
-- [Windows Executable](https://github.com/kanaka/websockify/wiki/Compiling-Websockify-as-Windows-Executable) -
+- [Windows Executable](https://github.com/novnc/websockify/wiki/Compiling-Websockify-as-Windows-Executable) -
 How to compile a Windows Executable.
 
-- [Windows Service](https://github.com/kanaka/websockify/wiki/Windows-Websockify-Service) - Readme for "noVNC Websocket Service.exe" for Windows.
+- [Windows Service](https://github.com/novnc/websockify/wiki/Windows-Websockify-Service) - Readme for "noVNC Websocket Service.exe" for Windows.
 
 ### Other noVNC pages:
 
-- [README](https://github.com/kanaka/noVNC/blob/master/README.md)
+- [README](https://github.com/novnc/noVNC/blob/master/README.md)
 
-- [Videos and Screenshots](http://kanaka.github.com/noVNC/screenshots.html)
+- [Videos and Screenshots](http://novnc.com/screenshots.html)
 
-- [Online demo/playback](http://kanaka.github.com/noVNC/demo1.html)
-
-- [Encrypted Connections](https://github.com/kanaka/websockify/wiki/Encrypted-Connections)
+- [Encrypted Connections](https://github.com/novnc/websockify/wiki/Encrypted-Connections)
