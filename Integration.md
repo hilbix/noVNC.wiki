@@ -16,8 +16,8 @@ make up noVNC and their Javascript API see the
 
 * See `vnc.html` for a fleshed out working example with a UI.
 
-* See `vnc_auto.html` for a working example that does not use
+* See `vnc_lite.html` for a working example that does not use
   `app/ui.js`. It statically defines the UI and provides callback
-  functions all on one page. `vnc_auto.html` takes host, port and
+  functions all on one page. `vnc_lite.html` takes host, port and
   password settings from the URL query string and automatically
   connects as soon as the page loads.
