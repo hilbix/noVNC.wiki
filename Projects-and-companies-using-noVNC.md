@@ -91,6 +91,8 @@ are using noVNC, please go ahead and add it to the end of the list.
 
 * [Xen Orchestra](https://xen-orchestra.com/oldforum/85-vm-console-keymap/0) use noVNC for Web CLI for their management interface for VMs based on Citrix XenServer
 
+* [Cisco](https://www.cisco.com) use noVNC in their Cisco Learning Labs to provide access to students for simulated training on routing and switching equipment over the Internet.
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
