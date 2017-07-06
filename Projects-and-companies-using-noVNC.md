@@ -93,6 +93,8 @@ are using noVNC, please go ahead and add it to the end of the list.
 
 * [Cisco](https://www.cisco.com) use noVNC in their Cisco Learning Labs to provide access to students for simulated training on routing and switching equipment over the Internet.
 
+* [Xerox](https://xerox.om) use noVNC for the Remote Control Panel functionality in their AltaLink product line.
+
 ## Projects/Companies using parts of noVNC
 
 Here is a list or projects/companies that I know of that are using
