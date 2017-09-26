@@ -57,6 +57,6 @@ A new language is added by doing:
 
 Make sure that `.UTF-8` is included in the locale string to avoid issues with character encodings.
 
-Next, edit `po/Makefile` and `app/ui.js` to update the `LINGUAS` variables. Note that the locale name has been normalised by `msginit` so pay attention to what it actually generated.
+Next, edit `po/Makefile` and `app/ui.js` to update the `LINGUAS` variables. Try to keep these lists alphabetically ordered. Note that the locale name has been normalised by `msginit` so pay attention to what it actually generated.
 
 Finally fill in the new `.po` the same way as an existing translation would be handled.
