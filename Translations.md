@@ -40,7 +40,7 @@ Next the individual translation files will be updated by running the command:
 
 This will merge all `.po` files with the new changes in `noVNC.pot`. **Do not** check in these files at this point. Instead send out these files to the translators and reset the files back to how they were. This avoids needless commits cluttering up the history.
 
-The translators can use standard gettext tools and procedures for updating the files. Commit the files once they are fully translated.
+The translators can use standard gettext tools and procedures for updating the files. One good example of a tool to use is `poedit`. Once you have received the `.po` files from the translators you should verify that they are fully translated (doesn't contain any empty msgstr) and that the 'fuzzy' markings are gone. Commit the files once they are fully translated.
 
 The code cannot use the `.po` files as they are, so they need to be converted to a Javascript representation:
 
