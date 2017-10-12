@@ -7,7 +7,7 @@
 - [[Projects/Companies|Projects and companies-using-noVNC]] - An extensive list of projects and
 companies that use noVNC
 
-- [[Modules/API|Modules API]] - The library modules that make up noVNC and their JavaScript API.
+- [[Modules/API|https://github.com/novnc/noVNC/blob/master/docs/API.md]] - The library modules that make up noVNC and their JavaScript API.
 
 - [[Integration]] - How to make noVNC work in existing projects.
 
