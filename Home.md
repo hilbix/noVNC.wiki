@@ -7,8 +7,6 @@
 - [[Projects/Companies|Projects and companies-using-noVNC]] - An extensive list of projects and
 companies that use noVNC
 
-- [[Modules/API|https://github.com/novnc/noVNC/blob/master/docs/API.md]] - The library modules that make up noVNC and their JavaScript API.
-
 - [[Integration]] - How to make noVNC work in existing projects.
 
 - [[Troubleshooting]] - How to troubleshoot noVNC problems
@@ -38,6 +36,8 @@ How to compile a Windows Executable.
 - [**noVNC.com**](http://novnc.com)
 
 - [README](https://github.com/novnc/noVNC/blob/master/README.md)
+
+- [Modules/API](https://github.com/novnc/noVNC/blob/master/docs/API.md)
 
 - [Videos and Screenshots](http://novnc.com/screenshots.html)
 
