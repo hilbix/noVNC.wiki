@@ -78,7 +78,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 
 * [Xen Orchestra](https://xen-orchestra.com/) use noVNC for Web CLI for their management interface for VMs based on Citrix XenServer
 
-* [Xerox](https://xerox.om) use noVNC for the Remote Control Panel functionality in their AltaLink product line.
+* [Xerox](https://xerox.com) use noVNC for the Remote Control Panel functionality in their AltaLink product line.
 
 * [Zentyal (formerly eBox)](http://www.zentyal.org):
   Used for VM management in version 2.1. Zentyal [PPA](https://launchpad.net/~zentyal/+archive/2.1/+packages) (package repository). noVNC in [source repository](http://trac.zentyal.org/browser/trunk/extra/novnc)
