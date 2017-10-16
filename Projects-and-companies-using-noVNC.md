@@ -47,9 +47,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 
 * [OpenNode](http://www.opennodecloud.com): used in OpenNode Management Console.
 
-* [openQRM](http://www.openqrm.com):
-  Included in [version 4.8](http://www.openqrm.com/?q=node/192).
-  Demo [video](http://www.openqrm-enterprise.com/news/details/article/remote-vm-console-plugin-available.html).
+* [openQRM](http://www.openqrm.com): Used to access machines in this cloud platform. Included in version 4.8.
 
 * [OpenStack](http://www.openstack.org): used in Cactus release
   of [OpenStack Compute (Nova)](http://nova.openstack.org/runnova/vncconsole.html).
