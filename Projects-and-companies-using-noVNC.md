@@ -38,6 +38,9 @@ are using noVNC, please go ahead and add it to the end of the list.
 * [LibVNCServer](http://libvncserver.sourceforge.net): 
   Included as alternative to Java client.
 
+* [MobileVNC](http://www.smartlab.at/mobilevnc/): 
+  MobileVNC includes noVNC and has direct WebSocket support in the server. [Demo](https://www.youtube.com/watch?v=Tnp1kcQih2M).
+
 * [Netcapsule](https://github.com/ikreymer/netcapsule) uses noVNC to allow users to browse old websites from web archives using old browsers (running Docker containers). So far supports Netscape, Mosaic and Firefox browsers.
 
 * [nodilex.com](http://www.nodilex.com) Nodilex uses noVNC instead of cloudstack's built-in console
@@ -52,9 +55,6 @@ are using noVNC, please go ahead and add it to the end of the list.
 * [OpenStack](http://www.openstack.org): used in [Nova](https://wiki.openstack.org/wiki/Nova).
 
 * [PeerVNC](https://github.com/InstantWebP2P/peer-vnc): PeerVNC integrates noVNC with Node.js and iWebPP.io for peer VNC views.
-
-* [PocketVNC](http://www.pocketvnc.com/blog/?page_id=7): 
-  PocketVNC includes noVNC and has direct WebSocket support in the server. [Blog post](http://www.pocketvnc.com/blog/?page_id=866) about the integration and architecture.
 
 * [Project-FiFo](http://project-fifo.net/): used in
   [FiFo SmartOS Cloud Orchestration Web UI](http://project-fifo.net/).
