@@ -29,8 +29,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 * [Foreman](http://theforeman.org): 
   Console/VNC access to libvirt/oVirt and VMWare ESX/VCenter in Foreman (Complete Machine Life Cycle Management). [Blog post](http://cloudprovisioning.wordpress.com/2012/04/04/what-is-in-the-pipe/).
 
-* [Ganeti Web Manager](http://code.osuosl.org/projects/ganeti-webmgr):
-  Feature [#1935](http://code.osuosl.org/issues/1935).
+* [Ganeti Web Manager](https://github.com/osuosl/ganeti_webmgr): Allows administrators and clients access to their ganeti clusters.
 
 * [GreenQloud](https://greenqloud.com): GreenQloud uses noVNC for the instance view.
 
