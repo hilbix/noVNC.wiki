@@ -76,7 +76,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 
 * [WebSockit2me](http://headsup.webs.com) is a WebSocket to TCP gateway for noVNC and a WebSocket Telnet Client built on TclHttpd.
 
-* [Xen Orchestra](https://xen-orchestra.com/oldforum/85-vm-console-keymap/0) use noVNC for Web CLI for their management interface for VMs based on Citrix XenServer
+* [Xen Orchestra](https://xen-orchestra.com/) use noVNC for Web CLI for their management interface for VMs based on Citrix XenServer
 
 * [Xerox](https://xerox.om) use noVNC for the Remote Control Panel functionality in their AltaLink product line.
 
