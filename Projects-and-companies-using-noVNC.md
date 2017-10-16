@@ -49,9 +49,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 
 * [openQRM](http://www.openqrm.com): Used to access machines in this cloud platform. Included in version 4.8.
 
-* [OpenStack](http://www.openstack.org): used in Cactus release
-  of [OpenStack Compute (Nova)](http://nova.openstack.org/runnova/vncconsole.html).
-  OpenStack [Screencast](http://player.vimeo.com/video/20787736?autoplay=1) with noVNC shown at about 2:17.
+* [OpenStack](http://www.openstack.org): used in [Nova](https://wiki.openstack.org/wiki/Nova).
 
 * [PeerVNC](https://github.com/InstantWebP2P/peer-vnc): PeerVNC integrates noVNC with Node.js and iWebPP.io for peer VNC views.
 
