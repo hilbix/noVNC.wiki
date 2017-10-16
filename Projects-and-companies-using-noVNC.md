@@ -78,7 +78,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 
 * [TestChameleon](http://testchameleon.com) uses noVNC to allow clients testing their product on any virtual Desktop environment out there, inside their browser. Sometimes we use it to [play Doom on an iPhone in a virtual Windows 7](https://www.linkedin.com/pulse/things-you-can-do-testchameleon-episode-1-doom-florian-schmitt) 
 
-* [ThinLinc](https://www.cendio.com/products/thinlinc/): Cendio's ThinLinc HTML5 client is based on noVNC. [HTML5 Client Feature page](https://www.cendio.com/products/thinlinc/features/html5.xhtml)
+* [ThinLinc](https://www.cendio.com/products/thinlinc/): Cendio's ThinLinc Web Access (HTML5 client) is based on noVNC. [Web Access Feature page](https://www.cendio.com/products/thinlinc/features/html5.xhtml)
 
 * [vr.org](http://www.vr.org) HostVirtual's console runs on noVNC
 
