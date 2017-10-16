@@ -14,8 +14,6 @@ are using noVNC, please go ahead and add it to the end of the list.
 
 * [Cisco](https://www.cisco.com) use noVNC in their Cisco Learning Labs to provide access to students for simulated training on routing and switching equipment over the Internet.
 
-* [cloud306](http://cloud306.com)
-
 * [Cloud-Bricks.net](https://www.cloud-bricks.net) uses noVNC to provide Web Access to their Virtual Machine Screens
  [Demo video](https://www.youtube.com/watch?v=yMb13chCGu8)
 
