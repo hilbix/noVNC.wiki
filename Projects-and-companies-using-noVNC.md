@@ -7,8 +7,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 * [Amahi](http://www.amahi.org): 
   Available as an [application](http://www.amahi.org/apps/novnc) for Amahi Home Server. [Wiki page](https://wiki.amahi.org/index.php/NoVNC).
 
-* [Archipel](http://archipelproject.org):
-  Demo [video](http://antoinemercadal.fr/archipelblog/wp-content/themes/ArchipelWPTemplate/video_youtube.php?title=VNC%20Demonstration&id=te_bzW574Zo)
+* [Archipel](http://archipelproject.org): Used to supervise virtual machines
 
 * [Brightbox](http://brightbox.com): 
   Used for the Brightbox Cloud Server [Graphical Console](http://docs.brightbox.com/guides/cli/graphical-console/)
