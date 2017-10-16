@@ -10,7 +10,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 * [Archipel](http://archipelproject.org): Used to supervise virtual machines
 
 * [Brightbox](http://brightbox.com): 
-  Used for the Brightbox Cloud Server [Graphical Console](http://docs.brightbox.com/guides/cli/graphical-console/)
+  Used for the Brightbox Cloud Server [Graphical Console](https://www.brightbox.com/docs/guides/manager/graphical-console/)
 
 * [Cisco](https://www.cisco.com) use noVNC in their Cisco Learning Labs to provide access to students for simulated training on routing and switching equipment over the Internet.
 
