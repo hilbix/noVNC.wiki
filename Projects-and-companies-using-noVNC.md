@@ -45,9 +45,7 @@ are using noVNC, please go ahead and add it to the end of the list.
 * [OpenNebula](http://opennebula.org):
   Added as feature in [OpenNebula release 3.0](http://blog.opennebula.org/?p=1626). Add in [issue #564](http://dev.opennebula.org/issues/564). Setup [instructions](http://opennebula.org/documentation:rel3.0:sunstone#vnc_requirements).
 
-* [OpenNode](http://www.opennodecloud.com): used in
-  [OpenNode Management Console](http://opennode.activesys.org/about/software-included-in-opennode/).
-  OMC [Screencast](http://opennode.activesys.org/about/opennode-management-console-screencast/).
+* [OpenNode](http://www.opennodecloud.com): used in OpenNode Management Console.
 
 * [openQRM](http://www.openqrm.com):
   Included in [version 4.8](http://www.openqrm.com/?q=node/192).
