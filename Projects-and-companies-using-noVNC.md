@@ -20,6 +20,8 @@ are using noVNC, please go ahead and add it to the end of the list.
 * [CloudSigma](http://www.cloudsigma.com):
   Used for VNC console access in their IaaS product.
 
+* [construct](https://github.com/shaneharris/construct): Uses noVNC to view a webvr control room. [Discussion and demo video](https://github.com/novnc/noVNC/pull/827).
+
 * [Dexter Industries](https://github.com/DexterInd/Raspbian_For_Robots) uses noVNC to allow educational users of the Raspberry Pi to control robots through their browser.
 
 * [digitalocean.com](http://www.digitalocean.com) Digital Ocean's console feature uses noVNC
