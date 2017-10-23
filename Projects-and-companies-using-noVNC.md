@@ -1,8 +1,6 @@
 ## Projects/Companies using noVNC
 
-Here is a list of projects/companies that we know of that are using noVNC in a
-released product or project. If you know of other projects or companies that
-are using noVNC, please go ahead and add it to the end of the list.
+Here is a list of projects/companies that we know of that are using noVNC in a released product or project. If you know of other projects or companies that are using noVNC, please go ahead and add it to the list. The list should be ordered alphabetically.
 
 * [Amahi](http://www.amahi.org): 
   Available as an [application](http://www.amahi.org/apps/novnc) for Amahi Home Server. [Wiki page](https://wiki.amahi.org/index.php/NoVNC).
