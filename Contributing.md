@@ -56,9 +56,9 @@ the changes*.
   issues fixed.
 
 - **Commit Message Body**: a full explanation of the change including:
- - why the change was made
- - any additional information that is not covered by the inline comments that
-   would be needed by an amateur developer to understand the change.
- - how the change was tested
- - cite any third party code including the license and the original location
-   and author
+  - why the change was made
+  - any additional information that is not covered by the inline comments that
+    would be needed by an amateur developer to understand the change.
+  - how the change was tested
+  - cite any third party code including the license and the original location
+    and author
