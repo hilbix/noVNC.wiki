@@ -4,9 +4,8 @@ make up noVNC and their Javascript interface see the [API specification](https:/
 
 ### noVNC integration notes
 
-* All files necessary for integrating noVNC are in the `core/`
-  subdirectory of the project.  Each file should indicate in a
-  comment (using ES6 module syntax) which other files it depends on.
+* All files necessary for integrating noVNC are in the `core/` subdirectory
+  of the project. Each module imports the other modules it depends on.
 
 * The `app/` subdirectory contains the files which run `vnc.html`.
 
