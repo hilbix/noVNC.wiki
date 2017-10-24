@@ -1,3 +1,5 @@
+**NOTE THAT THIS INFORMATION IS OUT OF DATE**
+
 Here are some thoughts related to noVNC performance including areas
 that have the most potential for improvement.
 
