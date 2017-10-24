@@ -1,7 +1,6 @@
 noVNC is designed to be easily integrated into existing web sites with
 the existing structure and styling. For details about the modules that
-make up noVNC and their Javascript API see the
-[[Modules API]] page.
+make up noVNC and their Javascript interface see the [API specification](https://github.com/novnc/noVNC/blob/master/docs/API.md).
 
 ### noVNC integration notes
 
