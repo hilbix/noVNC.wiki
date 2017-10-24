@@ -13,7 +13,7 @@
 
 - **Collaborate**: for non-obvious changes seek review/input from other team members.
 
-- **Support upstream**: noVNC and websockify are used by other projects with large user bases (e.g. OpenStack, Ganeti Web Manager). Try not to make changes that break upstream projects, or if you must make
+- **Support upstream**: noVNC and websockify are used by other projects with large user bases (e.g. OpenStack, ThinLinc). Try not to make changes that break upstream projects, or if you must make
   breaking changes make sure it is well documented and give plenty of warning.
 
 - **Testing**: test noVNC and websockify with multiple browsers. Test websockify with python 2.4 - 3.X.
