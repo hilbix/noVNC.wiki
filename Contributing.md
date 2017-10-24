@@ -42,8 +42,8 @@ the changes*.
 - **Modular**: keep the code modular. Do not violate API, modularity, and
   logical layering of the project. See
   [Modules API](https://github.com/novnc/noVNC/blob/master/docs/API.md). For
-  example, DOM manipulation should be limited to `include/webutil.js` and
-  `include/ui.js`.
+  example, DOM manipulation should be limited to `app/webutil.js` and
+  `app/ui.js`.
 
 - **Commit size**: each commit should represent a single logical change to the
   code base. A pull request or push can have multiple commits that represent a
