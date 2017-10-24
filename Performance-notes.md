@@ -1,4 +1,8 @@
-**NOTE THAT THIS INFORMATION IS OUT OF DATE**
+*
+
+**--> NOTE THAT THIS INFORMATION IS OUT OF DATE (2017-10-24) <--**
+
+*
 
 Here are some thoughts related to noVNC performance including areas
 that have the most potential for improvement.
