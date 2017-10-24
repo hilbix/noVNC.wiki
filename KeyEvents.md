@@ -1,3 +1,9 @@
+*
+
+**--> NOTE THAT THIS INFORMATION IS OUT OF DATE (2017-10-24) <--**
+
+*
+
 Here are some notes about noVNC keyboard event handling.
 
 ### Keyboard Events Across Browsers 
