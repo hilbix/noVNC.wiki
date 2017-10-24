@@ -9,13 +9,12 @@ make up noVNC and their Javascript interface see the [API specification](https:/
 
 * The `app/` subdirectory contains the files which run `vnc.html`.
 
-* The file `app/styles` directory contains basic styling for `vnc.html`.
-  The files `black.css` and `blue.css` provide an alternate styling.
+* The file `app/styles` directory contains basic styling for `vnc.html` and
+  vnc_lite.html.
 
 * See `vnc.html` for a fleshed out working example with a UI.
 
-* See `vnc_lite.html` for a working example that does not use
-  `app/ui.js`. It statically defines the UI and provides callback
-  functions all on one page. `vnc_lite.html` takes host, port and
-  password settings from the URL query string and automatically
-  connects as soon as the page loads.
+* See `vnc_lite.html` for a working example that does not use `app/ui.js`.
+  It statically defines the simple UI and provides callback functions all on
+  one page. `vnc_lite.html` takes host, port and password settings from the
+  URL query string and automatically connects as soon as the page loads.
