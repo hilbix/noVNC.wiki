@@ -37,6 +37,8 @@ How to compile a Windows Executable.
 
 - [README](https://github.com/novnc/noVNC/blob/master/README.md)
 
+- [noVNC discussion group](https://groups.google.com/forum/?fromgroups#!forum/novnc)
+
 - [Modules/API](https://github.com/novnc/noVNC/blob/master/docs/API.md)
 
 - [Videos and Screenshots](http://novnc.com/screenshots.html)
