@@ -1,6 +1,6 @@
 # Translations
 
-noVNC uses a fairly standard gettext based system for translations. There are some extra scripts to handle the HTML files and to convert the translations to a format easily read from Javascript.
+noVNC's full UI app (vnc.html) uses a fairly standard gettext based system for translations. There are some extra scripts to handle the HTML files and to convert the translations to a format easily read from Javascript.
 
 ## Marking
 
@@ -12,9 +12,9 @@ Strings that need to be translated are marked by wrapping them in the function `
 
 Remember to only mark literals, not variables or expressions.
 
-Then function `_()` is an alias for `Util.Localisation.get()`. New modules need to set up this alias by doing:
+Then function `_()` is an alias for `Localizer.get()`. New modules need to set up this alias by doing:
 
-    var _ = Util.Localisation.get;
+    var _ = Localizer.get;
 
 Just remember to avoid putting this in the global scope.
 
