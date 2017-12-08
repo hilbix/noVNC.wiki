@@ -1,3 +1,7 @@
+We accept code via pull requests. There are several guidelines that
+we expect contributors submitting code requests to follow. If you have issues
+following any of these guidelines, feel free to let us know.
+
 ## Committer Requirements:
 
 - **Respect**: Be respectful of project users and contributors (even if
@@ -37,7 +41,10 @@ understandable/maintainable to anyone who may be reviewing/accepting/fixing
 the changes*.
 
 - **Code style**: match the current coding style of the file(s) you are
-  working on.
+  working on. We don't have an official coding style guide, but the general
+  idea is:
+  * Use four spaces instead of tabs 
+  * prefix private variables and functions with an `_`
 
 - **Modular**: keep the code modular. Do not violate API, modularity, and
   logical layering of the project. See
@@ -50,6 +57,15 @@ the changes*.
   larger collection of functionality, but each commit should represent just
   one change if possible. Each commit should also be functional (i.e. pass
   testing) so that reverting and bisecting is possible.
+
+* **Clean history**: Squash your commits down in to a clean commit history.
+  For instance, there should not be "cleanup" commits where you fix issues in
+  previous commits in the same pull request. Before you go to commit, use
+  `git rebase -i` to squash these changes into the relevant commits.  For
+  instance, a good commit history might look like:
+  * Added support for FOO encoding
+  * Added support for BAR message
+  * Placed Button in UI to Trigger BAR
 
 - **Commit Message Header**: use a short (less than 70 characters) and
   descriptive first line for the commit. The first line should also refer to
