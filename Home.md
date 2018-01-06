@@ -2,12 +2,8 @@
 
 ### Wiki Pages
 
-- [[Browser Support|Browser-support]] - Minimum requirements of browser versions
-
 - [[Projects/Companies|Projects and companies-using-noVNC]] - An extensive list of projects and
 companies that use noVNC
-
-- [[Integration]] - How to make noVNC work in existing projects.
 
 - [[Troubleshooting]] - How to troubleshoot noVNC problems
 
@@ -21,10 +17,6 @@ advanced Websockify usage, etc.
 - [[Translations]] - Localization of JavaScript and HTML, how to add and modify.
 
 - [[Proxying with nginx]] - How to get noVNC to work with nginx reverse proxy.
-
-- [[Performance|Performance-notes]] - Notes on performance in different cases.
-
-- [[Keyboard Events|KeyEvents]] - Some notes about noVNC keyboard event handling.
 
 - [Windows Executable](https://github.com/novnc/websockify/wiki/Compiling-Websockify-as-Windows-Executable) -
 How to compile a Windows Executable.
