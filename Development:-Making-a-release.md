@@ -87,3 +87,9 @@ Pretty much the same as the beta but without the `beta` marker on everything. Th
    --date "2018-01-12 12:23+0100" \
    po/pl.po app/locale/pl.json
    ```
+
+1. Update the noVNC.com web page with the new release of noVNC:
+   ```
+   $ cd noVNC && git checkout v1.1.0
+   $ git commit -m "Update to noVNC 1.1.0 release" noVNC
+   ```
