@@ -55,7 +55,7 @@ In Nginx you need 3 items in your config:
 
 With this config, you can point your browser to http://example.com/vncws/vnc.html to use NoVNC. 
 
-It is recommended to run https rather than http. Obviously it is mor safe. But there is another tricky issue: 
+It is recommended to run https rather than http. Obviously it is more safe. But there is another tricky issue: 
 It seems that nginx refuses to upgrade to the ws protocol when no Connection or no Upgrade header entry is present. These very header entries are defined as hop-by-hop (RFC 2616, p. 91) and thus could have been removed by any proxy in between. Newer versions of Nginx seem not to add these entries if they are missing. That explains why connections could fail using http - they keep hanging. But using https no proxy in between can remove these headers. In this case the server section should read like this:
 
     ```
