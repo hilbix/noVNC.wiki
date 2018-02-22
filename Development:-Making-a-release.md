@@ -90,6 +90,6 @@ Pretty much the same as the beta but without the `beta` marker on everything. Th
 
 1. Update the noVNC.com web page with the new release of noVNC:
    ```
-   $ cd noVNC && git checkout v1.1.0
+   $ (cd noVNC && git fetch && git checkout v1.1.0)
    $ git commit -m "Update to noVNC 1.1.0 release" noVNC
    ```
