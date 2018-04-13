@@ -42,6 +42,7 @@ In Nginx you need 3 items in your config:
 
 3. A path to your base URL, where you want it to show up.
     ```
+        <other_config>
         location /vnc {
                 index vnc.html;
                 alias /var/www/noVNC/;
