@@ -46,7 +46,7 @@ In Nginx you need 3 items in your config:
 
         location /vnc {
                 index vnc.html;
-                alias /var/www/noVNC/;
+                alias /path/to/noVNC/;
                 try_files $uri $uri/ /vnc.html;
         }
 
