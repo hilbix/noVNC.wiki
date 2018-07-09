@@ -33,6 +33,8 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 
 * [GreenQloud](https://greenqloud.com): GreenQloud uses noVNC for the instance view.
 
+* [IDNT](https://www.idnt.net): Web console for instance access.
+
 * [Intel MeshCentral](https://meshcentral.com): Remote monitoring and management web site. [Blog post](http://software.intel.com/en-us/blogs/2011/10/13/meshcentralcom-all-javascript-vnc-support/) about integration of noVNC.
 
 * [LibVNCServer](http://libvncserver.sourceforge.net): 
