@@ -56,6 +56,8 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 
 * [OpenStack](http://www.openstack.org): used in [Nova](https://wiki.openstack.org/wiki/Nova).
 
+* [OpenVM Dashboard](https://openvm.tech): used in OpenVM Dashboard to connect to KVM/QEMU domains
+
 * [PeerVNC](https://github.com/InstantWebP2P/peer-vnc): PeerVNC integrates noVNC with Node.js and iWebPP.io for peer VNC views.
 
 * [Project-FiFo](http://project-fifo.net/): used in
