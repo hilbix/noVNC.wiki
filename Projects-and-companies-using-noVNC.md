@@ -56,8 +56,6 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 
 * [OpenStack](http://www.openstack.org): used in [Nova](https://wiki.openstack.org/wiki/Nova).
 
-* [OpenVM Dashboard](https://openvm.tech): used in OpenVM Dashboard to connect to KVM/QEMU domains
-
 * [OVH](https://ovh.com): used in KVM to connect to a KVM SSHed to a VPS
 
 * [PeerVNC](https://github.com/InstantWebP2P/peer-vnc): PeerVNC integrates noVNC with Node.js and iWebPP.io for peer VNC views.
@@ -75,6 +73,8 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 * [TestChameleon](http://blog.testbirds.com/a-short-introduction-to-testchameleon/) uses noVNC to allow clients testing their product on any virtual Desktop environment out there, inside their browser. Sometimes we use it to [play Doom on an iPhone in a virtual Windows 7](https://www.linkedin.com/pulse/things-you-can-do-testchameleon-episode-1-doom-florian-schmitt) 
 
 * [ThinLinc](https://www.cendio.com/products/thinlinc/): Cendio's ThinLinc Web Access (HTML5 client) is based on noVNC. [Web Access Feature page](https://www.cendio.com/products/thinlinc/features/html5.xhtml)
+
+* [VM Dashboard](https://vmdashboard.org): HTML5 and PHP based dashboard that uses libvirt to manage virtual machines running on the KVM/QEMU hypervisor. Uses noVNC for console connection to the virtual machines.
 
 * [vr.org](http://www.vr.org) HostVirtual's console runs on noVNC
 
