@@ -91,7 +91,7 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 
 ## Projects/Companies using parts of noVNC
 
-Here is a list or projects/companies that I know of that are using
+Here is a list or projects/companies that we know of that are using
 code from noVNC.
 
 * [Broadway (HTML5 GDK/GTK+ backend)](http://blogs.gnome.org/alexl/2011/03/15/gtk-html-backend-update/):
