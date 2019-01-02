@@ -12,6 +12,8 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 
 * [Cisco](https://www.cisco.com) use noVNC in their Cisco Learning Labs to provide access to students for simulated training on routing and switching equipment over the Internet.
 
+*[Cherry Host](https://www.cherry.host) use noVNC to provide Web Access to clients to control their Virtual Machines without need for another ssh program.
+
 * [Cloud-Bricks.net](https://www.cloud-bricks.net) uses noVNC to provide Web Access to their Virtual Machine Screens
  [Demo video](https://www.youtube.com/watch?v=yMb13chCGu8)
 
