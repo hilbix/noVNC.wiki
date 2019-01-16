@@ -24,7 +24,7 @@ Every visible string in the HTML files is translated by default. The attribute `
 
 ## Updating
 
-At some point it is time to update the translations based on all the additions and changes made to the code and HTML. This is usually done close to the release, after a "string freeze".
+Updating the translations is done as part of [the release procedure](https://github.com/novnc/noVNC/wiki/Development:-Making-a-release) and is done after a "string freeze". However for testing you might want to do it earlier.
 
 This work requires some extra Javascript modules. Install this by running `npm install` in the root noVNC directory. The gettext suite of tools also needs to be installed.
 
@@ -32,21 +32,19 @@ The first step is scanning the project and updating the template:
 
     make -C po update-pot
 
-This will re-generate the file `po/noVNC.pot`. Check in this file after you've reviewed it.
+This will re-generate the template file `po/noVNC.pot`.
 
 Next the individual translation files will be updated by running the command:
 
     make -C po update-po
 
-This will merge all `.po` files with the new changes in `noVNC.pot`. **Do not** check in these files at this point. Instead send out these files to the translators and reset the files back to how they were. This avoids needless commits cluttering up the history.
-
-The translators can use standard gettext tools and procedures for updating the files. One good example of a tool to use is `poedit`. Once you have received the `.po` files from the translators you should verify that they are fully translated (doesn't contain any empty msgstr) and that the 'fuzzy' markings are gone. Commit the files once they are fully translated.
+This will merge all `.po` files with the new changes in `noVNC.pot`.
 
 The code cannot use the `.po` files as they are, so they need to be converted to a Javascript representation:
 
     make -C po update-js
 
-Commit the files that have updated translations so that people downloading the project do not have to install all these extra tools.
+Play around as needed, but avoid committing anything that would otherwise be done as part of the release procedure.
 
 ## Adding new languages
 
