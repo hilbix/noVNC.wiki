@@ -9,12 +9,19 @@ Preparation
    * `API.md` - Any changes in the public API?
    * `EMBEDDING.md` and `LIBRARY.md` - Any changes on how to deploy/integrate noVNC?
 
+1. Temporarily edit `package.json` and update it to the new version. This makes sure we get the correct version number in the translation files.
+
 1. Update the translation template:
    ```
    $ make -C po update-pot
    $ git commit -m "Update translation template file" po/noVNC.pot
    ```
    You need to have run `npm install` beforehand to have the proper dependencies.
+
+1. Restore `package.json`:
+   ```
+   $ git checkout -- package.json
+   ```
 
 1. Update the `.po` files but **do not** commit these:
    ```
