@@ -14,7 +14,7 @@ vncserver :1
 
 * `x11vnc` can be used to share your current X desktop. Note that if
   you run noVNC on the X desktop you are connecting to via VNC you
-  will get a neat hall of mirrors effect, but the the client and
+  will get a neat hall of mirrors effect, but the client and
   server will fight over the mouse.
 
 ```
