@@ -41,7 +41,7 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 
 * [Intel MeshCentral](https://meshcentral.com): Remote monitoring and management web site. [Blog post](http://software.intel.com/en-us/blogs/2011/10/13/meshcentralcom-all-javascript-vnc-support/) about integration of noVNC.
 
-* [Janitor](https://janitor.technology): Janitor uses noVNC to allow developing projects like Firefox, Chromium and Servo in containers. [Demo](https://www.youtube.com/watch?v=5sNDMIh-iVw)
+* [Janitor](https://janitor.technology): Janitor uses noVNC to allow developing projects like Firefox, Chromium and Servo in containers. [Demo](https://www.youtube.com/watch?v=5sNDMIh-iVw).
 
 * [LibVNCServer](http://libvncserver.sourceforge.net): 
   Included as alternative to Java client.
