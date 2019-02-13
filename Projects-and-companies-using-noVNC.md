@@ -33,7 +33,7 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 
 * [Ganeti Web Manager](https://github.com/osuosl/ganeti_webmgr): Allows administrators and clients access to their ganeti clusters.
 
-* [Gitpod](https://www.gitpod.io): Gitpod uses noVNC to allow running graphical applications in its online workspaces. [Blog post](https://medium.com/gitpod/developing-native-ui-applications-in-gitpod-15af2967c24e)
+* [Gitpod](https://www.gitpod.io): Gitpod uses noVNC to allow running graphical applications in its online workspaces. [Blog post](https://medium.com/gitpod/developing-native-ui-applications-in-gitpod-15af2967c24e).
 
 * [GreenQloud](https://greenqloud.com): GreenQloud uses noVNC for the instance view.
 
