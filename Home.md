@@ -18,11 +18,6 @@ advanced Websockify usage, etc.
 
 - [[Proxying with nginx]] - How to get noVNC to work with nginx reverse proxy.
 
-- [Windows Executable](https://github.com/novnc/websockify/wiki/Compiling-Websockify-as-Windows-Executable) -
-How to compile a Windows Executable.
-
-- [Windows Service](https://github.com/novnc/websockify/wiki/Windows-Websockify-Service) - Readme for "noVNC Websocket Service.exe" for Windows.
-
 ### Other noVNC pages:
 
 - [**noVNC.com**](http://novnc.com)
