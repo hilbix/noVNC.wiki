@@ -28,6 +28,8 @@ Here is a list of projects/companies that we know of that are using noVNC in a r
 
 * [docker-selenium](https://github.com/elgalu/docker-selenium#novnc) uses noVNC to expose html access to the running selenium browsers performing testing inside the docker containers.
 
+* [easy-novnc](https://github.com/geek1011/easy-novnc): An easy way to run a noVNC instance and proxy with a single binary.
+
 * [Foreman](http://theforeman.org): 
   Console/VNC access to libvirt/oVirt and VMWare ESX/VCenter in Foreman (Complete Machine Life Cycle Management). [Blog post](http://cloudprovisioning.wordpress.com/2012/04/04/what-is-in-the-pipe/).
 
